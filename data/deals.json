@@ -491,6 +491,87 @@
   "en_portafolio": false
  },
  {
+  "nombre": "Zapia",
+  "website": "",
+  "pais": "Uruguay",
+  "ciudad": "Montevideo",
+  "sector": "IA / SaaS B2B",
+  "descripcion": "Asistente de IA dentro de WhatsApp para tareas cotidianas y financieras; Zapia Max compara precios en varios sitios y ejecuta la compra.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Juan Pablo Pereira",
+    "antecedentes": "CEO; fundador y ex CEO de Tiendamia (e-commerce cross-border). Resultado del exit no confirmado."
+   },
+   {
+    "nombre": "Nicolás Loeff",
+    "antecedentes": "CTO; ex líder de IA en Google Cloud, PhD en machine learning."
+   },
+   {
+    "nombre": "Martín Alcalá Rubí",
+    "antecedentes": "Chairman; cofundó MonkeyLearn (adquirida por Medallia) y Tryolabs."
+   },
+   {
+    "nombre": "Juan Olloniego",
+    "antecedentes": "Cofundador; sin detalle de antecedentes en la investigación."
+   },
+   {
+    "nombre": "Pablo Rodríguez-Bocca",
+    "antecedentes": "Cofundador; sin detalle de antecedentes en la investigación."
+   }
+  ],
+  "etapa": "seed",
+  "estado_ronda": "sin_info",
+  "ultima_ronda": "US$5M en ago 2023, liderada por Factory HQ. Sin info de rondas posteriores.",
+  "traccion": "Ranking de compras donde supera a ChatGPT (prensa, nov 2026). Sin cifras de usuarios ni ingresos; el servicio es gratuito y sin monetización.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 27,
+   "sector": 16,
+   "modelo": 4,
+   "traccion": 8,
+   "etapa_timing": 6
+  },
+  "tesis_match": "Equipo de primer nivel con experiencia en e-commerce (Tiendamia), un exit en IA (MonkeyLearn) y talento de Google; encaja con la ambición de liderar en IA y con el ADN de e-commerce del fondo. El canal WhatsApp y las compras con agentes de IA son un ángulo atractivo para LATAM.",
+  "riesgos": "Sin monetización ni ingresos visibles, y con una ronda de US$5M de 2023 puede estar ya fuera de la ventana pre-seed/seed y del tamaño de cheque de Latin Leap.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Juan Pablo, soy del equipo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Vimos la noticia de Zapia superando a ChatGPT en el ranking de compras y nos interesó mucho su apuesta por agentes de IA en WhatsApp. Nuestro fondo tiene tesis en IA aplicada y e-commerce, y conocemos bien el recorrido de Tiendamia. ¿Te interesa una conversación corta para conocer cómo va la monetización y si están planeando una nueva ronda?",
+  "confianza": "media",
+  "score": 61,
+  "fit": 55,
+  "key": "zapia",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Zapia, la startup uruguaya que supera a ChatGPT en compras",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMTJ1eW4tRnNCbmwwUGNNbkcySlJMOVJpRVRIUmprdEVlaGhwMl9IbWdsQldPYUhKVmdER0ZtLWthSzRzcXFteDZZZFRfekRERkdDRVNjV3o4ZFJPaGlXNWdncWN3OFNlNnlneGl5QnpCaDFqRDUwNTY5RndHd2hQTXJ5M2NBV19yWkVNM1luSjVtZw?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Startup uruguaya Zapia le gana a ChatGPT en un ranking: mirá por qué",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ2cxR0xVRVUzWlRUdU9zWmNYQW8xTDBlVzNWTERSNWUybVllZWFrd09Ga0xqUTB3MWQyVV9Kc0s2U0RHcnoxUUdVb0FKVVM5Y3hpLVJoUEh4YmczMEpGZkt2YnJLamRLTmZIMi1sYWs0TGZ3ZVQ0QW9RZWVjUnRYWEZEaFA3a19SV3Bla0JmRXBTZ0pZWjBWX1ZyWi1QaFAxWGZTMWdXYVQ3bmkxTnpTN21zTFhpWFlYM3l0MtIBwgFBVV95cUxOZVNMMEs0YXZpUGVSeWR1d09LNmpCOUhlSzVEa3BLaUkzVGJMcjV2VElNWkRxVER3TUx5eUR3QUJMNFo2NzY4VWU4cENXOGpoYmowdll3YnpQSk80a3ZwSHdyR1Q0NnBEV2xVNFdsdU82QUhlaWFBZGtydHhKYlZfdVkwMHJvNkhTalZzaDRpUEtDZHNTZDc3ZUpuSzBfOTZiLTk1RlU0X3U2WW5sVVZUekJPYk9sZkVwaE1OVlFWeTI5dw?oc=5",
+    "source": "El Observador",
+    "date": "2026-11-29"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://ecosistemastartup.com/zapia-la-startup-uruguaya-que-supera-a-chatgpt-en-compras/",
+   "https://www.df.cl/ripe/holandesa-prosus-invierte-us-7-millones-en-uruguaya-zapia-la-startup",
+   "https://ecosistemastartup.com/zapia-inteligencia-artificial-uruguaya-que-potencia-a-las-startups/",
+   "https://startupslatam.com/zapia-la-startup-uruguaya-detras-del-agente-ejecutivo-de-ia-para-whatsapp-recibe-us-725-millones/",
+   "https://www.startupjournal.io/article/zapia-levanta-7M",
+   "https://infonegocios.biz/nota-principal/ahora-podes-tener-un-asistente-personal-que-trabaje-como-vos-gratis-y-bien-uruguayo-la-startup-zapia-lanzo-zapia-max-una-ia-que-ejecuta-tareas-en-el-mundo-real"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "en_portafolio": false
+ },
+ {
   "nombre": "Efex",
   "website": "https://efexpay.com",
   "pais": "México",
@@ -986,6 +1067,81 @@
   ],
   "first_seen": "2026-11-16",
   "last_seen": "2026-11-23",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Ninja Hubs",
+  "website": "https://www.ninjahubs.cl",
+  "pais": "Chile",
+  "ciudad": "Santiago",
+  "sector": "Logística / Movilidad",
+  "descripcion": "Software de gestión de bodegas (Ninja WMS) con agentes de IA para inventarios y preparación de pedidos; antes red de reparto con repartidores independientes.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Andrés Rojas Ratinoff",
+    "antecedentes": "CEO. Ingeniero civil industrial U. de Chile; Project Engineer en TW Logística; cofundador y gerente de operaciones de eDarkstore."
+   },
+   {
+    "nombre": "Rodrigo Oportus Preller",
+    "antecedentes": "CTO y cofundador. Sin antecedentes adicionales verificados en las fuentes."
+   }
+  ],
+  "etapa": "pre-seed",
+  "estado_ronda": "cerro_recientemente",
+  "ultima_ronda": "US$200 mil liderada por la aceleradora Magical con ángeles, anunciada el 30 nov. 2026. Reportes previos de US$125 mil de Magical (oct. 2026) sin aclarar si son la misma ronda.",
+  "traccion": "Reporta más de 100 marcas en Chile, México y R. Dominicana y más de 1M de órdenes procesadas. Proyecta ventas de más de US$250K en 2026. Cifras sin verificar y con inconsistencias.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 14,
+   "sector": 15,
+   "modelo": 3,
+   "traccion": 11,
+   "etapa_timing": 12
+  },
+  "tesis_match": "Logística e infraestructura para e-commerce con una capa de IA aplicada (WMS con agentes), cerca de PuntoPost y del interés en IA. Cerró su pre-seed hace poco y puede ser candidata a seed con expansión a México.",
+  "riesgos": "Las cifras de tracción son inconsistentes (más de 100 marcas frente a 2 clientes en Chile, según un artículo de oct. 2026), el pivote de red de reparto a WMS es reciente y los fundadores no vienen de scale-ups ni tienen exits.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Andrés, te escribo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Vimos tu ronda con Magical y la apuesta de Ninja WMS con agentes de IA para México; nos interesa la logística para e-commerce. ¿Podemos hablar 20 minutos para conocer mejor la tracción en México y tus planes de seed?",
+  "confianza": "media",
+  "score": 55,
+  "fit": 43,
+  "key": "ninjahubs",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Ninja Hubs, logística: 3 claves para levantar capital",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd2hnSDlUT3RWZUYxdnlsYVpTZGpwbkYxNmFiMkNqMGFfcGtHREJYQndOTzY3SzhFRHhKMkNzcHNQTmhGTG9HU2VpZmxmTXZsdmJmM1RBeXhKTTJDR3ZUTHJ5bWtSSFBqUHpSMFJhMS1talFvUDlRbG1wYTZoeE1UX1JtajE5Zk9VY0E?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Startup chilena Ninja Hubs levanta US$200 mil y apuesta por ampliar su operación logística en México",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjRGYXp4djZ0UkszTThXRU1nTmliLVA0LVpXVWpEcTI2Q29YaHM5Q2ZYa1A5aVFjMTJocHFxLXhIWGhBSXVEN3l0ZVhtVkFRWXhnTmMtQ1JLOWpScmluVTRTR0JqR2hyeGVXSWprbjNHV0pPeld1TTBrLWJaRXZFS0d1Z1lrNl9oTjA0bDhMbTF1dkM3RWNOWlBB?oc=5",
+    "source": "DUPLOS.CL",
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Startup chilena Ninja Hubs apuesta por México e inteligencia artificial para cuadruplicar sus ventas",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN291dTFWWDVzbm0tTTg2dl9jbEwzVFdkSmppYWMyYnNZbnhUSUtFZnpmWk9lLUhUTHJROXNvWmszUC1FbGdpZGEydnZ4ODdBU0ZfMThkWmxjbVQ5WURRcFo2NlIzX3J3Qlk4YS04LWhWSnRwdzA4QUNQRFNhaVc4VFJRZFNLMUtPQUJpX1pkcFVlUUkxU19sUU9MWndFeUpjd002SklRdERyWVFqd21Nc3pfSnJOYzhvcnNrUWVsVkNaUjhzaE45aWN6MWtqNTFIRUU2YTJwTUhRanM?oc=5",
+    "source": "Epicentro Chile",
+    "date": "2026-11-26"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.tvn.cl/exponencial/noticias/startup-chilena-desarrolla-software-con-ia-para-automatizar-tareas-en",
+   "https://startupslatam.com/startup/ninja-hubs/",
+   "https://ecosistemastartup.com/ninja-hubs-logistica-3-claves-para-levantar-capital/",
+   "https://www.guiaminera.cl/startup-chilena-ninja-hubs-levanta-us200-mil-en-ronda-liderada-por-magical-y-apuesta-por-mexico-para-cuadruplicar-sus-ingresos-en-2027/",
+   "https://news.dropstab.com/es/aggregator/oy5dnwma-ninja-hubs-chilean-logistics-startup-raises-ususd200-000",
+   "https://portalinnova.cl/ninja-hubs-lanza-nueva-ronda-de-inversion-para-impulsar-la-sostenibilidad-en-la-logistica-urbana/"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
   "en_portafolio": false
  },
  {
@@ -2307,6 +2463,73 @@
   "en_portafolio": false
  },
  {
+  "nombre": "Boe",
+  "website": "https://boe.cl",
+  "pais": "Chile",
+  "ciudad": "Santiago",
+  "sector": "HealthTech",
+  "descripcion": "Clínica online de salud masculina para caída del pelo: evaluación en línea, receta de dermatólogo, farmacia magistral y despacho a domicilio por suscripción.",
+  "modelo_comparable": "El Hims & Hers de LATAM",
+  "fundadores": [
+   {
+    "nombre": "Lucas Poklepovic",
+    "antecedentes": "Cofundador y representante legal de la sociedad operadora; coincidió en NotCo con el CTO. Sin exits conocidos."
+   },
+   {
+    "nombre": "Gerardo Balbontín",
+    "antecedentes": "Cofundador; experiencia en Tantauco Ventures. Sin exits conocidos."
+   },
+   {
+    "nombre": "Ignacio Moreno",
+    "antecedentes": "CTO, part time desde mayo y full time desde agosto de 2025; ex NotCo."
+   }
+  ],
+  "etapa": "desconocida",
+  "estado_ronda": "cerro_recientemente",
+  "ultima_ronda": "Cerrada en enero de 2026 con Tantauco Ventures y Carreño; monto no encontrado",
+  "traccion": "Primera facturación en enero de 2025 con 3 pacientes; reporta entre 10.000 (sitio) y 50.000 (DF) pacientes, dato sin resolver. Equipo de 13. Solo Chile.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 12,
+   "sector": 9,
+   "modelo": 8,
+   "traccion": 11,
+   "etapa_timing": 8
+  },
+  "tesis_match": "Modelo probado (Hims & Hers) en LATAM con canal digital y suscripción recurrente, cercano al patrón de e-commerce/consumo del portafolio, y con tracción aparente. Tiene un CTO con paso por NotCo, pero el equipo no muestra exits ni scale-ups de peso.",
+  "riesgos": "Cifras de pacientes contradictorias (10K vs 50K), sin datos de ingresos, y la ronda ya cerró en enero de 2026, además de ser un mercado de un solo país (Chile) con regulación sanitaria.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Lucas, felicitaciones por ganar el MAS Pitch 2026. En Latin Leap invertimos en pre-seed y seed en LATAM y nos interesa mucho lo que están construyendo con Boe como versión local de Hims & Hers. Nos gustaría conocer mejor sus métricas (pacientes activos, retención, margen por suscripción) y sus planes de expansión a otros países. ¿Tendrías 20 minutos en las próximas semanas?",
+  "confianza": "media",
+  "score": 48,
+  "fit": 40,
+  "key": "boe",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Boe, la startup capilar chilena, gana el MAS Pitch 2026",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNME5oaEFHWWYtOTc2TGdhejNnVnloS2Q4N3B1MG01eDdMODRVY3R0Z2s0QU9OSDJGSGJQVkZ6TlhjcHhzeDY2T1YtbVNxbU9DNGFaMmhJY21rTjFRZXMwR1pBdmJLQUFETFFWbGNiZGp0aDFfMEp3aFJiWTFvS3lWeC1NMVBlV2JDcDVRaA?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-11-29"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://ecosistemastartup.com/boe-la-startup-capilar-chilena-gana-el-mas-pitch-2026/",
+   "https://ecosistemastartup.com/boe-salud-masculina-online-gana-el-df-mas-pitch-summit/",
+   "https://www.df.cl/df-mas/punto-de-partida/la-version-chilena-de-hims-hers-que-respaldo-tantauco-ventures-gano-el",
+   "https://www.boe.cl/",
+   "https://www.24horas.cl/startup-de-salud-masculina-boe-se-corona-ganadora-del-df-mas-pitch",
+   "https://boecosmetics.com/productos-de-terminacion/"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "en_portafolio": false
+ },
+ {
   "nombre": "Tachi",
   "website": "",
   "pais": "Chile",
@@ -3064,6 +3287,12 @@
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZlViRi1XNkVXb29tMkVaZmE5OGFvWVhiWlFNTFRoZGg0Vnh1a2hJYmRVZ3BhcjVWSjVvaHBqTnlSNkY4cm5EYThFTDRfSmdEZE50WVBkZEc5M2JybU5JWFE5bWtaOUFwUkNIaHRfRkk1RWkzSWViX0pxSmlOV2M0bTBWdjNPVDVyMU1OTUJn?oc=5",
     "source": "El Ecosistema Startup",
     "date": "2026-11-05"
+   },
+   {
+    "title": "Startup uruguaya de IA Mozart crea Kaudal y compra su primera cartera de deuda $ 50 millones",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRy15RWJKY242WFZFMVRlWlpGbWdaNVQtb3F0amFzVEJLYmhLQmNLRmd4NEFqemdDaGVKYm9zT19KT0xKNlp2X05iaGVsd1ZzNFFpU3BMZk1RZUxRZ3dXQkE0RG9KRTl5UGpMVWVlS01HeEF4NXRvWUxhcUExbG1UM2lRTlE2NTFCdnlkOHdnR0MtTVFGQ0xUSllERTdXTF9iVU9XLXVMdlBqdzJKZDhOOE1taGdvaGxoNHY5V21TYlJZb2xka0Q5MDNR?oc=5",
+    "source": "EL PAÍS Uruguay",
+    "date": "2026-11-27"
    }
   ],
   "fuentes_investigacion": [
@@ -3075,7 +3304,7 @@
    "https://es-us.noticias.yahoo.com/startup-salud-colombiana-mozartai-prepara-224000168.html"
   ],
   "first_seen": "2026-11-09",
-  "last_seen": "2026-11-09",
+  "last_seen": "2026-12-01",
   "en_portafolio": false
  },
  {
@@ -3264,6 +3493,144 @@
   ],
   "first_seen": "2026-10-23",
   "last_seen": "2026-10-23",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Stilo",
+  "website": "",
+  "pais": "Chile",
+  "ciudad": "",
+  "sector": "Consumo / Marketplace",
+  "descripcion": "Plataforma para que marcas encuentren creadores reales, gestionen campañas y midan clics y conversiones; cobra suscripción más 2% por venta.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Sergio Diez",
+    "antecedentes": "Cofundador y vocero; experiencia previa no encontrada."
+   },
+   {
+    "nombre": "Sofía Jiménez",
+    "antecedentes": "Estilista de moda y creadora de contenido, de las primeras usuarias; lidera la expansión a México."
+   },
+   {
+    "nombre": "Santiago Vergara",
+    "antecedentes": "Rol y experiencia no encontrados; el equipo pasó por Platanus Ventures con una solución de cobranza judicial que abandonó."
+   }
+  ],
+  "etapa": "seed",
+  "estado_ronda": "cerro_recientemente",
+  "ultima_ronda": "US$765K semilla, reportada hace ~4 días; lideró Fen Ventures, con Platanus Ventures y ángeles.",
+  "traccion": "300 marcas y más de 2.000 creadores verificados en Chile y México; equipo de 10 personas; pruebas en Argentina y Perú. Ingresos no reportados.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 10,
+   "sector": 11,
+   "modelo": 3,
+   "traccion": 10,
+   "etapa_timing": 8
+  },
+  "tesis_match": "Marketplace digital de performance para marcas y creadores, con foco en canal digital y expansión Chile-México. Encaja con el patrón de consumo y e-commerce, aunque no es IA como sugería el titular.",
+  "riesgos": "Fundadores con poca trayectoria verificable, sin ingresos ni crecimiento reportados, y el titular de 'influencers virtuales con IA' contradice las fuentes.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Sergio, felicitaciones por la ronda semilla y por la expansión a México. En Latin Leap invertimos en pre-seed y seed en LATAM, con interés en e-commerce y plataformas digitales para pymes y marcas. Nos gustaría conocer mejor su modelo de suscripción más comisión y la tracción en México. ¿Tendrías 20 minutos en las próximas semanas?",
+  "confianza": "media",
+  "score": 42,
+  "fit": 34,
+  "key": "stilo",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Chile's Stilo raises $765K to take its AI influencer platform to Mexico",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd245bUZaQi1xbkM2Uld1V00zMDZqOGJhTms5Q1d1eW14MjVRN1Y1Sng4NGpIeTdKM2JrWTdmam5Udmc0Yy1KVXlVUmRsSERxSk5rUjZSTmpUR2tlejJ1d1FhZ1UzZnlkdVpGaVprMnZPeWlkYnByOVYzZVJRckdhS3gzNXNPWS1nZ180N3dGb2cyRHB6UGJ4dVN3a2RKZ2lnZDQ4TlcxYw?oc=5",
+    "source": "Dealroom",
+    "date": "2026-11-27"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://ecosistemastartup.com/stilo-startup-chilena-de-influencers-levanta-us765-000/",
+   "https://www.df.cl/df-mas/punto-de-partida/modelos-hechos-con-inteligencia-artificial-la-startup-por-la-que-aposto",
+   "https://www.emol.com/noticias/Economia/2024/05/08/1130178/startup-chilena-adinfluence.html",
+   "https://dealroom.co/news/176765-chile-s-stilo-raises-765k-to-take-its-ai-influencer-platform-to-mexico/",
+   "https://app.dealroom.co/news/note/chile-s-stilo-raises-765k-to-take-its-ai-influencer-platform-to-mexico",
+   "https://www.24horas.cl/tendencias/tecnologia-y-ciencias/lanzan-primer-grupo-de-influencers-chilenos-creados-con-ia"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Andén",
+  "website": "https://anden.tech",
+  "pais": "Argentina",
+  "ciudad": "Mendoza",
+  "sector": "IA / SaaS B2B",
+  "descripcion": "Software que automatiza la gestión societaria, fiscal y contable de empresas, como capa digital sobre zonas francas para convertirlas en zonas económicas digitales.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Simón Puebla",
+    "antecedentes": "Cofundador y director de negocios; formación internacional (Madrid, Londres, Pekín). Sin exits ni operación en scale-ups de la región conocidos."
+   },
+   {
+    "nombre": "María Milagros Santamaría",
+    "antecedentes": "Designada CEO; abogada con Oxford Blockchain Strategy Programme; lideró business development y fundraising en Crecimiento."
+   },
+   {
+    "nombre": "Santiago Bermúdez",
+    "antecedentes": "Cofundador, CPA; una nota de mayo de 2026 lo llama CEO, lo que contradice la designación de Santamaría."
+   },
+   {
+    "nombre": "Teófilo Beato",
+    "antecedentes": "Cofundador y Chief Public Affairs; sin más detalle de trayectoria."
+   }
+  ],
+  "etapa": "pre-seed",
+  "estado_ronda": "cerro_recientemente",
+  "ultima_ronda": "Pre-seed de US$1,3M con un inversor privado y un fondo de VC del sector tecnológico (nombres sin identificar); pre-money US$20M, dilución ~6,75%; fecha exacta sin confirmar.",
+  "traccion": "Sin evidencia de clientes, ingresos ni crecimiento. Las fuentes indican etapa inicial de monetización y no se encontró modelo de cobro.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 12,
+   "sector": 12,
+   "modelo": 3,
+   "traccion": 2,
+   "etapa_timing": 12
+  },
+  "tesis_match": "SaaS B2B para formalización y burocracia empresarial en LATAM, en la línea de infraestructura para pymes, con pre-seed recién cerrado que lo hace candidato a seed. El encaje con el portafolio es parcial y el ángulo de zonas económicas especiales es poco convencional.",
+  "riesgos": "Equipo sin perfil técnico evidente ni exits, con roles de CEO poco claros, sin tracción verificable y con una valuación pre-money de US$20M alta para pre-seed.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola María Milagros, vi la nota sobre Andén y la forma en que digitalizan la gestión societaria, fiscal y contable sobre zonas francas. En Latin Leap invertimos en pre-seed y seed de infraestructura y SaaS B2B para pymes en LATAM. Nos gustaría conocer cómo va la monetización y los primeros clientes, y quiénes forman el equipo técnico. ¿Tienes 30 minutos en las próximas semanas para conversar?",
+  "confianza": "media",
+  "score": 41,
+  "fit": 29,
+  "key": "anden",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Andén, la startup mendocina que digitaliza la burocracia",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcldCNnIzOGN6LXljUXFYX2prSl9SMDRFa2E5OGIxM21PMHgtWkQtWVBuaGptNncxdFJTcDFwYTE4SnVEWnlsWEswRTZnNzAxZlU3YUdkYVVrbzJTMmlOdGl6TlBxX3NFVmNWZDVFLW1zMkd1UFU2OElUUExOT2lsU2czbGpLRklRSzVMcUNlNA?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-11-30"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://ecosistemastartup.com/anden-la-startup-mendocina-que-digitaliza-la-burocracia/",
+   "https://www.mdzol.com/economia/2026/11/30/la-startup-mendocina-socia-de-nvidia-que-transforma-la-burocracia-en-un-negocio-digital-1998382.html",
+   "https://www.cronista.com/negocios/un-dream-team-de-emprendedores-busca-convertir-a-mendoza-en-la-silicon-valley-argentina/",
+   "https://startupslatam.com/anden-el-referente-de-latam-para-la-infraestructura-digital-para-startups/",
+   "https://mercado.com.ar/ruta-digital/anden-acordo-con-mendoza-soluciones-para-constitucion-digital-y-cumplimiento-normativo-empresarial",
+   "https://bankmagazine.com.ar/anden-y-mendoza/"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
   "en_portafolio": false
  },
  {
@@ -3960,6 +4327,69 @@
   "en_portafolio": false
  },
  {
+  "nombre": "NexEnzymes",
+  "website": "nexenzymes.bio",
+  "pais": "Chile",
+  "ciudad": "Santiago",
+  "sector": "Otro",
+  "descripcion": "Biotech que produce enzimas PCR/qPCR, master mix y formulaciones a medida para laboratorios de diagnóstico, I+D y centros académicos, reduciendo la dependencia de importaciones.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Bernardo Collao",
+    "antecedentes": "CEO y profesor asociado en la PUC; postdoctorado en Fraunhofer Chile Research (2013-2014). Sin empresas previas ni exits conocidos."
+   },
+   {
+    "nombre": "Rodrigo Perez-Lara",
+    "antecedentes": "Senior Scientist especializado en purificación de proteínas. Sin experiencia comercial verificada."
+   }
+  ],
+  "etapa": "pre-seed",
+  "estado_ronda": "cerro_recientemente",
+  "ultima_ronda": "€100.000 de inversión directa de Eatable Adventures vía programa Raíces, fines de noviembre de 2026 (fecha aproximada)",
+  "traccion": "Lanzó seis reactivos en abril 2025, siete meses después de fundarse; más de 30 clientes en Chile. Sin datos de ingresos ni crecimiento.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 12,
+   "sector": 3,
+   "modelo": 1,
+   "traccion": 9,
+   "etapa_timing": 12
+  },
+  "tesis_match": "Cumple los filtros duros: Chile, pre-seed y base tecnológica (biotech). Tiene clientes tempranos y acaba de cerrar un pre-seed, así que podría ser candidata a seed. Pero no se parece a los patrones del portafolio (fintech, comercio, IA/SaaS) ni al ADN operador de e-commerce.",
+  "riesgos": "Equipo científico-académico sin experiencia comercial ni exits, en un negocio de manufactura de laboratorio muy distinto al foco digital del fondo, con ingresos sin verificar.",
+  "accion": "descartar",
+  "mensaje_contacto": "Hola Bernardo, felicitaciones por entrar a Raíces y por llegar a más de 30 clientes en Chile en tan poco tiempo. En Latin Leap invertimos en pre-seed y seed de LATAM, sobre todo en fintech, comercio digital e IA aplicada, así que NexEnzymes queda algo fuera de nuestro foco actual. Nos encantaría seguir su evolución y, si más adelante se expanden a México o Argentina con tracción, conversar. ¿Les parece si nos mantenemos en contacto?",
+  "confianza": "media",
+  "score": 37,
+  "fit": 25,
+  "key": "nexenzymes",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "NexEnzymes: biotech chilena entra a Raíces con €100.000",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeHVqVC15RFhUQmZjcVdRcGhPN0FQSzM0WE1zclJTMkVJd1RZQVhIRjZfSG9zTUlUSVFKQ0NzWkZ0RnJPXzdhM0RyMVgzUExlajhTNmNaS2czcVdrOEpVaW5hUzJDS0ZqdFd0VkhtLUN6aVY5TVBycGdoX0EtUDN4RnJtblpGemw4elZFdVFB?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-11-30"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.linkedin.com/in/bcollao/",
+   "https://www.emis.com/php/company-profile/CL/NexEnzymes_SpA_en_23170003.html",
+   "https://eatableadventures.com/blog/raices-announces-its-second-cohort-five-agrifoodtech-startups-from-spain-and-latin-america/",
+   "https://capital-riesgo.es/es/articles/eatable-adventures-ampl-a-su-portfolio-de-inversi-n-con-la-segunda-cohorte-de-ra-ces/",
+   "https://nexenzymes.bio/about/",
+   "https://biobase.whitefordresearch.com/companies-db?technology=reverse+transcriptase+enzymes"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "en_portafolio": false
+ },
+ {
   "nombre": "FinMaq",
   "website": "https://finmaq.com.co",
   "pais": "Colombia",
@@ -4124,6 +4554,60 @@
   "en_portafolio": false
  },
  {
+  "nombre": "Tumi Robotics",
+  "website": "https://tumirobotics.com",
+  "pais": "Perú",
+  "ciudad": "Lima",
+  "sector": "IA / SaaS B2B",
+  "descripcion": "Robots e IA para inspección y monitoreo de infraestructura en entornos peligrosos o de difícil acceso; vende y arrienda equipos a minería e infraestructura.",
+  "modelo_comparable": "",
+  "fundadores": [],
+  "etapa": "desconocida",
+  "estado_ronda": "sin_info",
+  "ultima_ronda": "sin info",
+  "traccion": "Proyecta triplicar ingresos al cierre de 2026 (es proyección, no dato confirmado). 80% de ventas viene de minería e infraestructura. Sin cifras absolutas.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 8,
+   "sector": 11,
+   "modelo": 2,
+   "traccion": 8,
+   "etapa_timing": 5
+  },
+  "tesis_match": "Encaja parcialmente con la ambición de liderar inversiones en IA aplicada B2B, con tecnología como motor y clientes industriales recurrentes en LATAM. Es hardware y robótica, más pesado en capital y menos cercano al patrón de portafolio (fintech, comercio, SaaS).",
+  "riesgos": "Sin información de fundadores, ronda ni etapa; con 10 años de operación y modelo intensivo en hardware, puede estar más allá de seed o no ser un negocio de VC studio.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola, soy del equipo de Latin Leap, un VC studio con base en Medellín y presencia en CDMX que invierte en pre-seed y seed en LATAM. Vimos el crecimiento de Tumi Robotics y nos interesa su enfoque de robótica e IA aplicado a minería e infraestructura. ¿Les gustaría conversar 20 minutos sobre su momento actual, su equipo y si están levantando capital? Quedamos atentos.",
+  "confianza": "baja",
+  "score": 34,
+  "fit": 29,
+  "key": "tumirobotics",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Tumi Robotics: startup peruana de robots triplica ventas",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQekxqbnFnNXNpWFBXTkozMjZJb29FWkQ5aFFpSjJwTERGVmctQ0U3anFPQ3l5RXIwOEpVY3pwT3pXcy1mUUMzbUdDWUVwZkRfaXMwd3dhQzZsdFhHMXd0QWFrSnVzcWc1WHQzbTFRblhpZkVOcUpHZ3BJWExaUVhfUkxfb0JkQ0l0OWlQTmVxbw?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-11-29"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://app.dealroom.co/companies/tumi_robotics",
+   "https://gestion.pe/economia/empresas/tumi-robotics-espera-triplicar-sus-ingresos-y-apunta-a-nuevos-mercados-mineros-noticia/",
+   "https://startupslatam.com/tumi-robotics-la-startup-peruana-de-robotica-e-inteligencia-artificial-que-apuesta-por-revolucionar-la-mineria-en-chile/",
+   "https://gestion.pe/economia/empresas/startup-peruana-tumi-robotics-la-mas-escalable-del-south-summit-korea-2024-empresas-startups-peruanas-emprendimiento-tecnologia-noticia/",
+   "https://www.linkedin.com/company/tumi-robotics",
+   "https://www.crunchbase.com/organization/tumi-robotics"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "en_portafolio": false
+ },
+ {
   "nombre": "Ainwater",
   "website": "ainwater.com",
   "pais": "Chile",
@@ -4176,6 +4660,12 @@
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaHNOU0U3cExnX0tEUVRaSDh2V3RMWUUzNy1ORGVPT0sxS3RlREtlSHVkMTlZcFNfUEJjM2FCbW5GLXJ1MjBEMG9UdEtuSHEwbmczOWdXNElVUHZSZVgybjFPc0t5MDdIWWtxNDhqWnhvU2Y0Q3BQWE4tQTVlM05Jaml3RQ?oc=5",
     "source": "El Ecosistema Startup",
     "date": "2026-11-23"
+   },
+   {
+    "title": "Chilean startup AInwater raises $1.34M to expand in Brazil",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS3phVUwxTFUzN1NmMzd1aVR5MjRlNnRoZ1NLUFdxWkRPZlc0T2tFYmJMdVBCeVcwY2FzV0dsc3doekk5SlRvcU5rdmFqUEU5MExYMlZFcW9jYXlVY1J5Vl9Uc1pLa2kwN3VGZ2dIQndMZzk1SDhkbmtwSHM2SGhSbHVtaHprSjDSAYwBQVVfeXFMUFg2ZEo1OVFMbG96MHJpcGhGZ2xvMWFZMUJFczAxVGJaNDZTekVMRU83X21LTERwWlFqOWNkSUxaVk85TDl1NkF6R3BtOEdtSk4tQmhyNElQRXVFY0J3V0Z2X2lUZmxMdlRRYlJBblVHRTRBbEN4TWZScFptSE9VVGJCc3V0cGhFWkhwTkw?oc=5",
+    "source": "LatamList",
+    "date": "2026-11-26"
    }
   ],
   "fuentes_investigacion": [
@@ -4187,7 +4677,7 @@
    "https://www.blogventurecapital.com/Ainwater-Cierra-Ronda-Inicial-de-537-Mil-USD-para-Expansion-en-Colombia-y-Espana_a550.html"
   ],
   "first_seen": "2026-11-23",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-12-01",
   "en_portafolio": false
  },
  {
@@ -5216,6 +5706,73 @@
   "en_portafolio": false
  },
  {
+  "nombre": "Pimentón",
+  "website": "https://pimenton.io",
+  "pais": "Argentina",
+  "ciudad": "Desconocida",
+  "sector": "Otro",
+  "descripcion": "Gestiona las ventas por delivery de restaurantes y cadenas en apps de terceros, cobrando un fee mensual por administrar el canal digital.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Juan Ignacio Haun",
+    "antecedentes": "Ex Rappi; origen de la idea en su experiencia con cadenas y locales independientes. Rol exacto no confirmado."
+   },
+   {
+    "nombre": "Tomás Pereyra Iraola",
+    "antecedentes": "Paso por Linio y Kitchenita. Rol y exits no confirmados."
+   },
+   {
+    "nombre": "Ignacio Aranciaga",
+    "antecedentes": "Ex Scotiabank. Rol y estudios no confirmados."
+   }
+  ],
+  "etapa": "desconocida",
+  "estado_ronda": "sin_info",
+  "ultima_ronda": "sin info",
+  "traccion": "Declaran ~1M de órdenes mensuales, 400-500 marcas y ~1.500 locales; un cliente pasó de 8.000 a 80.000 pedidos/mes. Sin ingresos ni verificación.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": false
+  },
+  "puntajes": {
+   "equipo": 17,
+   "sector": 8,
+   "modelo": 2,
+   "traccion": 13,
+   "etapa_timing": 5
+  },
+  "tesis_match": "Equipo con paso por Rappi y Linio, y servicio a pymes gastronómicas con canal digital, que se acerca al patrón de infraestructura para el comercio pequeño. La tracción declarada es llamativa.",
+  "riesgos": "Es un modelo de servicios (fee por gestión) sin software propio, por lo que no cumple el filtro de base tecnológica y es poco escalable; además no hay datos de ronda ni de ingresos.",
+  "accion": "descartar",
+  "mensaje_contacto": "Hola Juan, soy del equipo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Vimos la nota sobre Pimentón y nos llamó la atención la tracción con más de 400 marcas y su origen en Rappi. Hoy nuestro foco está en negocios con tecnología propia como núcleo, así que no es un encaje directo, pero nos gustaría conocer cómo ven evolucionar el producto. ¿Les interesa una conversación corta?",
+  "confianza": "media",
+  "score": 30,
+  "fit": 20,
+  "key": "pimenton",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Pimentón: la startup argentina que rentabiliza el delivery",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ1c4TkVvSTFqWlM5UTJlS2J6ZFJzWEF1U2VRMVkxc3FYV05iaUxQQ2hLUmlTWkJGOGc5ZUptLTBzM0JaWmg2MnBsWHZ0ejhlcDNiaEdrNnBRTDVib25WMmhYMFNwNlFia0x4SGExVWFkdmgwWExINmRuRmYxRnpGWHRWVjJlZ1Z0RlRzVkpqY0c4Zw?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-11-30"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://ecosistemastartup.com/pimenton-la-startup-argentina-que-rentabiliza-el-delivery/",
+   "https://www.lanacion.com.ar/economia/negocios/la-startup-argentina-que-busca-hacer-rentable-el-delivery-para-los-restaurantes-nid30112026/",
+   "https://www.yelp.com/biz/piment%C3%B3n-buenos-aires?hrid=9btxkCu2tnPptfFgY5wWWg",
+   "https://www.iprofesional.com/negocios/468979-argentinos-lograron-que-los-restaurantes-ganen-mas-plata-con-el-delivery",
+   "https://www.yelp.com/biz/piment%C3%B3n-buenos-aires",
+   "https://www.paginasamarillas.com.ar/fichas/pizzeria-pimenton-el-rey-de-las-canastitas_17110109"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "en_portafolio": false
+ },
+ {
   "nombre": "Pomelo",
   "website": "https://pomelo.la",
   "pais": "Argentina",
@@ -5350,6 +5907,69 @@
   "en_portafolio": false
  },
  {
+  "nombre": "SEMQ",
+  "website": "thesemqgroup.ai",
+  "pais": "Argentina",
+  "ciudad": "Desconocido",
+  "sector": "IA / SaaS B2B",
+  "descripcion": "SDK de infraestructura de IA que comprime representaciones, persiste y compara estados, y se despliega en Python, Rust, Go y TypeScript/WebAssembly.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Andrés Mac Allister",
+    "antecedentes": "Fundador y CEO; antes fundó RumIA (2024), IA aplicada a tambos. Sin exits ni estudios confirmados."
+   },
+   {
+    "nombre": "Guillermo Bodnar",
+    "antecedentes": "Exdirectivo de Globant; opera el proyecto entre Argentina y Silicon Valley."
+   }
+  ],
+  "etapa": "pre-seed",
+  "estado_ronda": "cerro_recientemente",
+  "ultima_ronda": "US$860.000 pre-seed, fecha exacta sin confirmar (notas de dic-2026); Draper Cygnus, AIR Capital, Enzyme VC, DraperU Ventures. Posible ángel previo de US$350K y ronda de US$460K sin confirmar.",
+  "traccion": "Clientes declarados en el ecosistema de IA californiano y conversaciones para integrarse en pipelines de LLMs. Sin ingresos, usuarios ni crecimiento verificables.",
+  "filtros": {
+   "geografia": false,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 12,
+   "sector": 10,
+   "modelo": 1,
+   "traccion": 6,
+   "etapa_timing": 12
+  },
+  "tesis_match": "Encaja con la ambición en IA y con una etapa pre-seed, pero es infraestructura deep-tech para desarrolladores y no una IA aplicada a pymes o comercio de LATAM. Su mercado y sus clientes están en EE.UU.",
+  "riesgos": "El mercado objetivo y los clientes están en EE.UU., la ronda ya está cerrada con inversores de Silicon Valley y no hay evidencia de ingresos ni precios.",
+  "accion": "descartar",
+  "mensaje_contacto": "Hola Andrés, te escribimos de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en IA y software B2B. Vimos la noticia de su ronda de US$860K y nos interesó el enfoque del SDK. Nos gustaría conocer cómo ven su mercado y si planean expandirse a clientes en LATAM. ¿Tendrían 20 minutos para conversar?",
+  "confianza": "media",
+  "score": 30,
+  "fit": 20,
+  "key": "semq",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "SEMQ, la startup argentina de IA que levanta US$860.000",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOczJNWjBhWGRwOUE0YlRKM0NjX2RhQlpUTXFfYm0ycGNhS2ZSMEdhd29wbGRlUl9FYnEtRVhMYlRzQkpaYmkxMXpaN21hZ1JMSlhqczh5el8tc01FeGY3ZzFEVlZxYkxGSWNqdTFETVhTdlkxZDlNWDR6Rk8tV0JnYlUxUnQyU0hHS1pGaw?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-01"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.lanacion.com.ar/economia/IA/es-argentino-guardo-una-formula-durante-15-anos-y-hoy-promete-revolucionar-la-inteligencia-nid30112026/",
+   "https://fortunaweb.com.ar/blog/de-un-cuaderno-de-la-facultad-a-silicon-valley-la-apuesta-de-un-argentino",
+   "https://www.linkedin.com/in/andresmacallister/",
+   "https://ecosistemastartup.com/semq-la-startup-argentina-de-ia-que-levanta-us860-000/",
+   "https://www.infobae.com/sociedad/2026/04/24/el-teorema-del-cuaderno-el-emprendedor-argentino-que-guardo-una-idea-durante-quince-anos-y-hoy-impresiona-a-silicon-valley/",
+   "https://www.iproup.com/startups/68237-creo-una-tecnologia-para-reducir-costos-de-ia-y-va-por-silicon-valley"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "en_portafolio": false
+ },
+ {
   "nombre": "Vambe",
   "website": "https://vambe.ai",
   "pais": "Chile",
@@ -5412,6 +6032,12 @@
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbGlkcHpwaFVnNGF4X3pCS1FQMmt3QnpIU09PeERkNkRTMWoyRmhNU2hILWdHOEY4czZqZC1LbVpZd09xVmt4SlFkZlhaT3didE9iMnVkSkFlaFM5SjJzcl9hYzdlMVAtOFc5LV8tbnhSczBTVkZnRHNOVlhCMGI0VDN6aUw5Zw?oc=5",
     "source": "El Ecosistema Startup",
     "date": "2026-11-14"
+   },
+   {
+    "title": "Vambe despide a unas 15 personas en Chile, México y Brasil",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcnFWWVc3REpLMUJINXJnLTRZVDRsVW5ac2pBOGJsRXVncEZqMUkydUFPUE5weFd3YW5tN1VQdndrNHJGU081aF9sUGpWdVFybGY1dDZNdlZJWGxGMHVaUllmRFczd3BLMU1rcXVGZ0ROUXNheXBQY2VYR0E3a0tVSnZ6c2JxdTd3TXRHTXRCTmtSdw?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-11-27"
    }
   ],
   "fuentes_investigacion": [
@@ -5423,7 +6049,7 @@
    "https://www.theclinic.cl/2026/11/13/whatsapp-gana-terreno-como-canal-de-ventas-en-el-comercio-electronico-segun-un-analisis-de-vambe/"
   ],
   "first_seen": "2026-11-16",
-  "last_seen": "2026-11-16",
+  "last_seen": "2026-12-01",
   "en_portafolio": false
  },
  {
@@ -5550,6 +6176,73 @@
   ],
   "first_seen": "2026-11-16",
   "last_seen": "2026-11-16",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "MIDDA",
+  "website": "https://midda.cl",
+  "pais": "Chile",
+  "ciudad": "",
+  "sector": "Otro",
+  "descripcion": "Startup chilena de IoT que desarrolla hardware y software a medida (sensores, conectividad y plataforma en la nube) para industria, residuos y monitoreo ambiental.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Jonathan Oyarzo",
+    "antecedentes": "Cofundador y director comercial. Experiencia previa no encontrada."
+   },
+   {
+    "nombre": "Natalia Gajardo",
+    "antecedentes": "Cofundadora y directora de tecnología según el sitio. Experiencia previa no encontrada."
+   },
+   {
+    "nombre": "Cristian Ayala",
+    "antecedentes": "Director técnico. Experiencia previa no encontrada."
+   }
+  ],
+  "etapa": "desconocida",
+  "estado_ronda": "sin_info",
+  "ultima_ronda": "sin info (posible inversión de Startup BioBio, no confirmada; acceso a fondo de financiamiento de 100+Labs, monto n/d)",
+  "traccion": "Pasó de un piloto de seis meses a proveedor permanente de Nutrisco (planta de congelados en Romeral). KSB citado como cliente. Ingresos y crecimiento no verificados.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 7,
+   "sector": 6,
+   "modelo": 1,
+   "traccion": 9,
+   "etapa_timing": 6
+  },
+  "tesis_match": "Hay una señal comercial concreta, con un corporativo que pasó de piloto a proveedor permanente, y el equipo es complementario entre lo comercial y lo técnico. Pero el IoT industrial a medida queda lejos de los patrones del portafolio (fintech pyme, comercio pequeño, IA/SaaS) y no es un modelo replicado.",
+  "riesgos": "El negocio parece de proyectos a medida (hardware y software) con poca escalabilidad, sin modelo de cobro claro y con mercado concentrado en Chile.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Jonathan, soy del equipo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Vimos que MIDDA pasó de un piloto de seis meses a ser proveedor permanente de Nutrisco, y nos interesó mucho. Nos gustaría entender mejor su modelo de ingresos, qué parte es recurrente y si están pensando en levantar capital pronto. ¿Tendrían 20 minutos para conversar en las próximas semanas?",
+  "confianza": "baja",
+  "score": 29,
+  "fit": 23,
+  "key": "midda",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "MIDDA, startup chilena de IoT, ya es proveedor de Nutrisco",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOWVIN0xkd1dlMlJHdzg4ekxhZkl4Ukp3YkZ1TFZ3ZU1LUjJpQkR1SVNDY194bHJxUFZ4VGNTUjNud2VNZTJzbXB0MzZOdHV1TWFxVE5TRVNGUHNpcnlacDVCODRDOTYxU0ZuSDV3MDRPSkR6Y0ROVXVKVWhtdVdpNUpvbUc1bUU2T1lOcDR1NEg?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-11-26"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://ecosistemastartup.com/midda-startup-chilena-de-iot-ya-es-proveedor-de-nutrisco/",
+   "https://www.zoominfo.com/c/midda/546786298",
+   "https://supermercadoaldia.cl/noticias/startup-midda-pasa-a-ser-proveedor-permanente-de-nutrisco-tras-piloto-en-su-planta-de-romeral",
+   "https://www.datoavisos.cl/dato-pyme/midda-y-entel-crean-mini-robots-para-controlar-los-residuos/",
+   "https://www.incubaudec.cl/midda-la-empresa-chilena-que-desarrolla-soluciones-tecnologicas-para-la-industria-5-0-y-smart-cities-alista-las-maletas-a-espana/",
+   "https://www.midda.cl/en/quienes-somos"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
   "en_portafolio": false
  },
  {
