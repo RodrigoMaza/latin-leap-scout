@@ -686,6 +686,12 @@
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSmU3SXlCbGdraXExa3VPbFktaG9UZUEzWVdBcWJWSFNON0VycU9uMkZ3YlhtTTZJT3Yta0dNQXN6SmNWR0l6SzVRNE5SOWlzeG9uOFFJTHVvd0VsenliNWNFbXJodk8xMjZ4T0RCMjlEaUZTY2Y2OElLQWJZdUZqd1l5U29GOWcxMW5V?oc=5",
     "source": "El Ecosistema Startup",
     "date": "2026-10-22"
+   },
+   {
+    "title": "Chile's Puente OS raises $200K pre-seed to connect enterprise systems",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3p1dnFCZUdtODFpUndlTzJIdVRVTzBqeTN2UGFPOGIxX3Fra2s5RE9KaFhxQlZ4QWptdUdJakQ2VURmelhoXzFtdTJMeUgwUHhoY1QyYTRxalhSOEVHSGlmWHlWUVBXRmhvZ3FzVlg3QmoxUmljLUMteUN3NzVKZFV2Si0yU0VxNnFELVBLYWZ4SzJyU3p3T05pb2liTDBhUVZnTg?oc=5",
+    "source": "Dealroom",
+    "date": "2026-12-02"
    }
   ],
   "fuentes_investigacion": [
@@ -697,7 +703,7 @@
    "https://ecosistemastartup.com/puente-os-sistema-operativo-de-ia-con-us500k-de-arr/"
   ],
   "first_seen": "2026-10-23",
-  "last_seen": "2026-10-23",
+  "last_seen": "2026-12-08",
   "en_portafolio": false
  },
  {
@@ -1070,6 +1076,69 @@
   "en_portafolio": false
  },
  {
+  "nombre": "Agentlyx AI",
+  "website": "https://agentlyx.ai",
+  "pais": "Argentina",
+  "ciudad": "Rosario",
+  "sector": "IA / SaaS B2B",
+  "descripcion": "SaaS de gestión para clínicas dentales con agentes de IA que atienden pacientes 24/7 por WhatsApp, teléfono e Instagram, más agenda, historias clínicas y caja.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Gonzalo Mattar",
+    "antecedentes": "CEO. Experiencia previa, exits y estudios no encontrados."
+   },
+   {
+    "nombre": "Matias Corrado",
+    "antecedentes": "Cofundador y COO. Excoordinador IT en Data Mining en Banco Ciudad; títulos en Sistemas de Información y Administración."
+   }
+  ],
+  "etapa": "pre-seed",
+  "estado_ronda": "levantando",
+  "ultima_ronda": "Levantando pre-seed de US$500K, su primera ronda; inversionistas y valuación sin info.",
+  "traccion": "Clientes con más de un año pagando suscripciones; opera en varias provincias argentinas; un establecimiento con 80+ profesionales. Cifras de clientes e ingresos no encontradas.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 10,
+   "sector": 15,
+   "modelo": 2,
+   "traccion": 8,
+   "etapa_timing": 20
+  },
+  "tesis_match": "SaaS B2B con IA aplicada para pymes de salud, alineado con las apuestas en IA (Keybe, Dapta) y con la ronda pre-seed abierta ahora. Ya hay clientes pagando con retención de más de un año.",
+  "riesgos": "Equipo con poca trayectoria operativa verificable (CEO sin antecedentes encontrados), tracción sin cifras y posible confusión entre IA médica y recepción dental, además de homónimos.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Gonzalo, soy del equipo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Vimos que Agentlyx está levantando US$500K y nos interesa su enfoque de IA para clínicas. ¿Podrías compartirnos número de clientes pagando, MRR y churn, y contarnos cómo piensan expandirse a otros países de la región? Con gusto agendamos una llamada corta.",
+  "confianza": "media",
+  "score": 55,
+  "fit": 35,
+  "key": "agentlyxai",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Agentlyx AI, startup rosarina de IA médica, busca US$500K",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkdraEwyY2c1aGpNNk1rTUxTRFpXMjU5V1BxcnRCOXFIam9IR2NzM2ZjaDk5amlyazZXSEpnYy1CX3Q1ZDFQdjdKLWRkQ0xGazdsUEtxZlhEQUdNRTNMLWlxQUFHa25NSjk0bHVmV01aRm5WLVZnd2VCaFBUNVZNYktjMDk0eUJJbUQta0Jn?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-06"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://ecosistemastartup.com/agentlyx-ai-startup-rosarina-de-ia-medica-busca-us500k/",
+   "https://www.framer.com/marketplace/templates/agentlyx/",
+   "https://www.lacapital.com.ar/negocios/una-startup-rosarina-busca-inversores-y-apunta-al-mercado-latinoamericano-la-salud-n10295623.html",
+   "https://www.linkedin.com/in/matiascorrado/",
+   "https://en.wikipedia.org/wiki/Rosario_Board_of_Trade",
+   "https://en.wikipedia.org/wiki/%C3%81ngel_Dior"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "en_portafolio": false
+ },
+ {
   "nombre": "Ninja Hubs",
   "website": "https://www.ninjahubs.cl",
   "pais": "Chile",
@@ -1130,6 +1199,24 @@
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN291dTFWWDVzbm0tTTg2dl9jbEwzVFdkSmppYWMyYnNZbnhUSUtFZnpmWk9lLUhUTHJROXNvWmszUC1FbGdpZGEydnZ4ODdBU0ZfMThkWmxjbVQ5WURRcFo2NlIzX3J3Qlk4YS04LWhWSnRwdzA4QUNQRFNhaVc4VFJRZFNLMUtPQUJpX1pkcFVlUUkxU19sUU9MWndFeUpjd002SklRdERyWVFqd21Nc3pfSnJOYzhvcnNrUWVsVkNaUjhzaE45aWN6MWtqNTFIRUU2YTJwTUhRanM?oc=5",
     "source": "Epicentro Chile",
     "date": "2026-11-26"
+   },
+   {
+    "title": "Ninja Hubs recauda US$200K para expandirse en México",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMTI0M3NxUEEteGRxdkFBWkcwblJqRklnRHhEYjJtZlFFY0RRRjJsbjNIVFlyTk40dDFDZVAteWJaWmVsdHBDMGVpcFpocWkwZnNqMTFQcWVvZ210MDlHRWhpcjVyU01HWDVRdWVISzBkVktEQWctNHNMaXlKRWNGLWwwN1RLNVQ1Ty1scTZwSzZUNjBTbDNLVE5ob2RtZw?oc=5",
+    "source": "Mexico Business News",
+    "date": "2026-12-01"
+   },
+   {
+    "title": "Ninja Hubs Raises US$200,000 to Expand in Mexico",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzhld3c1LWhPM0dqZzBueXRHWkF6ZlRmOEI4WHljWW40UF9jT3dEcUxISm5ReWtsWGVtVjdxSG5kLTFxUkZtYld6YzZTMWRYVkgtYk1ZblJHWU9oQjZoeDJIRDAxNkg2bG9IR1d3MnF3d3hzR1QzdkppaXlwUm54Z0prNzc1YWExdUFz?oc=5",
+    "source": "Mexico Business News",
+    "date": "2026-12-01"
+   },
+   {
+    "title": "Ninja Hubs raises $200,000 to scale logistics software into Mexico",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOejhxVkwzbmYzM192ekNnYm9CZDZSRjRyc2FyWV9RS2xWSHpERmxNVEZqUm0weENtZUx6WXVqM2JkZDctUmYxalVsdnUxdWxwRmZFSFg4V043bFU0OWg3WENOSGJTQ0llTk9PcDl4VC1iVW5rWlQ4U3FVOTdhNFNlb3VCN0VXTVZyanpzUFljUkVvX2Z4QlNWenpITDZENVM5?oc=5",
+    "source": "Dealroom",
+    "date": "2026-12-07"
    }
   ],
   "fuentes_investigacion": [
@@ -1141,7 +1228,7 @@
    "https://portalinnova.cl/ninja-hubs-lanza-nueva-ronda-de-inversion-para-impulsar-la-sostenibilidad-en-la-logistica-urbana/"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-08",
   "en_portafolio": false
  },
  {
@@ -1457,6 +1544,73 @@
   ],
   "first_seen": "2026-11-02",
   "last_seen": "2026-11-02",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Roma AI",
+  "website": "https://teamroma.ai",
+  "pais": "Chile",
+  "ciudad": "Santiago",
+  "sector": "IA / SaaS B2B",
+  "descripcion": "Plataforma para que empresas creen, operen y gobiernen agentes de IA conectados a calendarios, pagos y catálogos, con cobro por volumen de conversaciones.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Richard Barbera",
+    "antecedentes": "CEO y cofundador; años construyendo asistentes conversacionales para retailers como Cencosud; concibió la empresa en febrero de 2025."
+   },
+   {
+    "nombre": "Javier Hernández",
+    "antecedentes": "Cofundador; rol y experiencia previa no encontrados."
+   },
+   {
+    "nombre": "Benjamín De Oto",
+    "antecedentes": "Cofundador; rol y experiencia previa no encontrados."
+   }
+  ],
+  "etapa": "seed",
+  "estado_ronda": "cerro_recientemente",
+  "ultima_ronda": "Seed de US$1,2M, agosto 2026, liderada por Invexor Venture Partners, con el ángel Ramón Heredia",
+  "traccion": "Más de 50 empresas y más de 500.000 mensajes al mes; clientes regulados en banca, seguros, salud y retail, sobre todo en Chile. ARR no informado.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 14,
+   "sector": 18,
+   "modelo": 2,
+   "traccion": 12,
+   "etapa_timing": 8
+  },
+  "tesis_match": "Es IA aplicada / SaaS B2B en LATAM, el sector donde Latin Leap quiere liderar, y la lidera un CEO con experiencia operativa en retail. Ya cerró su seed, así que encaja como seguimiento o follow-on, no como nuevo cheque inicial.",
+  "riesgos": "El seed de US$1,2M ya está cerrado y lo lideró Invexor, así que hay poco espacio para entrar; además faltan ARR, perfil de los otros cofundadores y diferenciación frente a otras plataformas de agentes.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Richard, felicitaciones por el seed liderado por Invexor y por llegar a más de 50 empresas con Roma AI. En Latin Leap (Medellín y CDMX) invertimos en IA aplicada y SaaS B2B en LATAM y nos interesa mucho lo que construyen en agentes para empresas reguladas. Nos gustaría conocer su ARR, retención y planes para expandirse fuera de Chile. ¿Tendrías 30 minutos en las próximas semanas para conocernos y estar al tanto de cara a su próxima ronda?",
+  "confianza": "media",
+  "score": 54,
+  "fit": 46,
+  "key": "romaai",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Roma AI: startup chilena de agentes IA suma a Invexor",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUXBBcnl4aFEtejZJcXE2NjBiWkM0N1QtM2tyZTJNSVh0Z3RneU13akpPRFhXY0hCbExPajZORjU3QzA2UnFSRFdXTlJlb0dSOVBtSllFMlplSkxXbGk0ZWViSlpFcUw1bHJKbXdxTDhTTDJvc1BhOGEweFpmS3dKWGcwMDk2dXlCbGxV?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-07"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://app.dealroom.co/news/note/roma-ai-raises-1-2m-seed-to-scale-ai-agents-across-latin-america",
+   "https://startupslatam.com/roma-ai-capta-us-12-millones-para-escalar-sus-agentes-de-ia-en-empresas-reguladas-de-latinoamerica/",
+   "https://ecosistemastartup.com/roma-ai-startup-chilena-de-agentes-ia-suma-a-invexor/",
+   "https://www.elrepuertero.cl/noticia/tecnologia/roma-ai-recibe-inversion-de-invexor-tras-pasar-por-discovery-y-se-prepara-para-cr",
+   "https://pulsocapital.com/roma-ai-capta-us1-2-millones-para-desarrollar-agentes-de-ia-conectados-a-sistemas-empresariales/",
+   "https://roundos.ai/funding/companies/roma-ai"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
   "en_portafolio": false
  },
  {
@@ -2270,6 +2424,71 @@
   "en_portafolio": false
  },
  {
+  "nombre": "VeciGo",
+  "website": "https://vecigo.app",
+  "pais": "Argentina",
+  "ciudad": "Desconocido",
+  "sector": "Consumo / Marketplace",
+  "descripcion": "Red social barrial donde vecinos piden u ofrecen ayuda y encuentran oficios y comercios cercanos, con timbre digital QR/NFC físico.",
+  "modelo_comparable": "El Nextdoor de LATAM",
+  "fundadores": [
+   {
+    "nombre": "Ignacio Yebra",
+    "antecedentes": "Fundador único; experiencia previa, exits y estudios no encontrados."
+   }
+  ],
+  "etapa": "pre-seed",
+  "estado_ronda": "levantando",
+  "ultima_ronda": "Autofinanciada con US$20.000; busca pre-semilla de US$100.000 con ángeles, sin cierre ni inversores identificados.",
+  "traccion": "Lanzó en mayo 2026: 1.200 vecinos validados, 400 activos mensuales, 150 comercios/independientes, +20% en 30 días sin publicidad; sin ingresos reportados.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 7,
+   "sector": 9,
+   "modelo": 6,
+   "traccion": 8,
+   "etapa_timing": 20
+  },
+  "tesis_match": "Levanta pre-seed ahora y replica un modelo probado (Nextdoor) en LATAM con canal físico-digital para el comercio local. Encaja parcialmente con la infraestructura para comercio pequeño, pero es más social/consumo que fintech, logística o IA.",
+  "riesgos": "Fundador único sin trayectoria verificada, ronda de solo US$100K con ángeles (por debajo del cheque del fondo) y monetización de una red social barrial sin ingresos probados.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Ignacio, soy del equipo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Vimos el lanzamiento de VeciGo y nos llamó la atención el timbre QR como solución al problema de adquisición en redes barriales. Nos gustaría conocer tu trayectoria, la evolución de usuarios activos y cómo planeas monetizar con comercios. ¿Tienes 20 minutos esta semana?",
+  "confianza": "media",
+  "score": 50,
+  "fit": 30,
+  "key": "vecigo",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "VeciGo: cómo funciona la red social barrial que incorpora timbres QR",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUTM4enJ1bG9LczNPRnJHMTRCNk5ISnF4RVlpekNOMDI3Wm5LRlFDZW80SURabzRKLWgyX1dOWTdSSDZoYjF5SzhuRDZ4TnJIN0RraUllOHlrWDgzb0hZVUkyRWg4aU1YTk84VXdiMGJNNlNaYnhlemlaR0Jma2dqRm5Sam5TelUybkh0VVZQdEwybFFxdklPZ1dPUHNfREZLa1J5MzFwUlhMWEVfaGVDZHZScHlldlHSAbcBQVVfeXFMT1EzOHpydWxvS3MzT0ZyRzE0QjZOSEpxeEVZaXpDTjAyN1puS0ZRQ2VvNElEWm80Si1oMl9XTlk3Ukg2aGIxeUs4bkQ2eE5ySDdEa2lJZTh5a1g4M29IWVVJMkVoOGlNWE5POFV3YjBiTTZTWmJ4ZXppWkdCZmtnakZuUmpuU3pVMm5IdFVWUHRMMmxRcXZJT2dXT1BzX0RGS2tSeTMxcFJYTFhFX2hlQ2R2UnB5ZXZR?oc=5",
+    "source": "iProfesional",
+    "date": "2026-12-06"
+   },
+   {
+    "title": "VeciGo: la red social barrial argentina con timbre QR",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdDVzMU5vTGwtRVlOaXZ4RTB5UGM0ZmlQQnNCaGE3blJZVFpfUmZsVG5HX2xOd1BBUlZyemFxOFI1RFV1RUhtVmlNMmkzblJnYkp0M3B6NnhpTE50QWtJNTg0QnlONk41eXdlckp3ZlBHOEVBT0NvS194cTB5M2VfMHBmUERmNnpPdml3?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-06"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.iprofesional.com/negocios/470822-vecigo-como-funciona-la-red-social-barrial-que-incorpora-timbres-qr",
+   "https://ecosistemastartup.com/vecigo-la-red-social-barrial-argentina-con-timbre-qr/",
+   "https://ecosistemastartup.com/category/startups-por-pais/startup-startup-sudan-del-sur/",
+   "https://ecosistemastartup.com/forbes-30-under-30-2027-energia-ia-y-clima/",
+   "https://www.emprendeargentino.com.ar/",
+   "https://www.vecigou.com/auth/login/"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "en_portafolio": false
+ },
+ {
   "nombre": "Zumma",
   "website": "zummafinancial.com",
   "pais": "México",
@@ -2401,6 +2620,77 @@
   ],
   "first_seen": "2026-10-23",
   "last_seen": "2026-10-23",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Narpi",
+  "website": "",
+  "pais": "Uruguay",
+  "ciudad": "Montevideo",
+  "sector": "Fintech",
+  "descripcion": "Plataforma que permite a las empresas ofrecer inversión desde el sueldo con incentivo adicional sobre lo ahorrado; no administra ni custodia fondos.",
+  "modelo_comparable": "El 401(k) de LATAM",
+  "fundadores": [
+   {
+    "nombre": "Rodrigo Martínez",
+    "antecedentes": "CEO; fundador de Rooftop Tech Hub, del cual Narpi es spin-off."
+   },
+   {
+    "nombre": "José Ignacio Martínez",
+    "antecedentes": "CFO; ex analista en Latin Securities."
+   },
+   {
+    "nombre": "Iván García",
+    "antecedentes": "Co-CTO; experiencia en arquitectura y desarrollo de plataformas financieras."
+   },
+   {
+    "nombre": "Felipe Cabrera",
+    "antecedentes": "Co-CTO; experiencia en arquitectura y desarrollo de plataformas financieras."
+   }
+  ],
+  "etapa": "pre-seed",
+  "estado_ronda": "sin_info",
+  "ultima_ronda": "sin info",
+  "traccion": "Siete empresas preparando el piloto (Infuy, QAlified, GeneXus Consulting). Sin ingresos, usuarios ni crecimiento reportados. Aliados: Delta Asset Management y Guyer & Regules.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 15,
+   "sector": 14,
+   "modelo": 6,
+   "traccion": 6,
+   "etapa_timing": 8
+  },
+  "tesis_match": "Fintech de inversión y ahorro con canal B2B2C vía empleadores, cercana a Luable/MejorCDT y con ángulo HR-tech, adaptando un modelo probado (401(k)) a LATAM. El equipo es completo y complementario (negocio, finanzas, tecnología).",
+  "riesgos": "Uruguay es un mercado pequeño, el modelo de ingresos con las empresas no está claro y no hay evidencia de pagos ni de ronda en curso.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Rodrigo, soy del equipo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Vimos Narpi y nos pareció interesante llevar la lógica del 401(k) a la región, junto con el piloto con siete empresas. ¿Cómo piensan cobrar a las empresas y cuál es su plan de expansión más allá de Uruguay? Si están por levantar capital, nos encantaría conversar 20 minutos.",
+  "confianza": "media",
+  "score": 49,
+  "fit": 41,
+  "key": "narpi",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Narpi: la startup uruguaya que premia el ahorro de empleados",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdUtpX3E3WGJzNmNwU2NXMms1bHBMLThjM04xVkJoN1Z0RHpYaHdUVE9YRXUxNFZGajJ0aXNnbGtEVDl5SUJaR1NMVjRHRGZmWm1oM3p6OFZub1NzZDZCUy1Md2hsQmRKOGp4bm12b2dEblM4dXRnclNVYWt5RThIQjZfWkdOZk9XcXZudUlHcmtmNVE4?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-07"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.elobservador.com.uy/cafe-y-negocios/invertir-el-sueldo-y-incentivos-la-empresa-la-plataforma-que-un-grupo-uruguayos-creo-convertir-el-ahorro-un-beneficio-corporativo-n6066224",
+   "https://ecosistemastartup.com/narpi-la-startup-uruguaya-que-premia-el-ahorro-de-empleados/",
+   "https://ecosistemastartup.com/berriup-amplia-al-dia-14-su-xxii-convocatoria-de-startups/",
+   "https://www.linkedin.com/in/rod-martinez/",
+   "https://www.emprendar.com/tema/startups/",
+   "https://www.linkedin.com/in/santiago-martinez-/"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
   "en_portafolio": false
  },
  {
@@ -3383,6 +3673,205 @@
   "en_portafolio": false
  },
  {
+  "nombre": "C1DO1",
+  "website": "c1do1.ai",
+  "pais": "Chile",
+  "ciudad": "Santiago",
+  "sector": "EdTech",
+  "descripcion": "Plataforma de aprendizaje experiencial con IA: los alumnos suben videos practicando habilidades y reciben retroalimentación; licencias por alumno para educación en salud, técnica y corporativa.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Julián Varas",
+    "antecedentes": "CEO y fundador, médico cirujano, magíster en investigación en salud con mención en simulación (UC Chile), finalista MassChallenge 2020."
+   },
+   {
+    "nombre": "Nicolás Prieto",
+    "antecedentes": "Gerente comercial y de estrategia de C1DO1; sin más antecedentes ni exits previos encontrados."
+   }
+  ],
+  "etapa": "seed",
+  "estado_ronda": "cerro_recientemente",
+  "ultima_ronda": "US$2,5M liderada por Invexor Venture Partners con fondos chilenos y mexicanos y ángeles, diciembre 2026 (fecha exacta de cierre sin confirmar); antes US$400K de Duoc UC en 2020",
+  "traccion": "80 clientes con licencias por alumno, 16 países (otra fuente dice 15), equipo de 18; usuarios entre 10.000 y 40.000 sin conciliar; sin ingresos ni crecimiento reportados.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 14,
+   "sector": 9,
+   "modelo": 2,
+   "traccion": 10,
+   "etapa_timing": 8
+  },
+  "tesis_match": "IA aplicada con SaaS B2B de licencias recurrentes, con clientes pagando y presencia multi-país. Encaja con la ambición en IA, pero EdTech está lejos del patrón central de portafolio (fintech pyme, comercio pequeño, logística).",
+  "riesgos": "Ronda de US$2,5M recién cerrada con lead institucional, el equipo fundador tiene perfil clínico/académico sin scale-up de la región ni exits, y la tracción no está cuantificada en ingresos.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Julián, felicitaciones por la ronda de US$2,5M con Invexor. En Latin Leap (VC studio en Medellín y CDMX) invertimos en pre-seed y seed con foco en IA aplicada y SaaS B2B en LATAM, y nos interesa lo que están construyendo con C1DO1. Nos encantaría conocer la evolución de ingresos, retención de licencias y expansión en la región. ¿Te parece una conversación corta para conocernos y mantenernos en contacto de cara a futuras rondas?",
+  "confianza": "media",
+  "score": 43,
+  "fit": 35,
+  "key": "c1do1",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "C1DO1, la edtech chilena de IA, levanta US$2,5M",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ldmExYjl5R19Eek9Ca0tRWVQyYkpITU9GMEx5QTJFaTZMeXBBdks4Rzh6Wk8tNVhRQThVNjJuMFpmMVlxdDFDMkRzTnBXT0w5SklvTGs0Q0QzbHBFVTdWVjRyaWo0MkhIQW1RQTFUZ2NjZklqUjEtbm5hdmhfa28?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-07"
+   },
+   {
+    "title": "Chile's C1DO1 raises $2.5M to scale AI skills training",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbi1fdEhnSHZOU1VfaWZLMlByNDFzOTc3d2RqTjJBc2oyRkgwUzJaRlBvaW82UnlXUm5GOHF2QWlLaF9TRXdzcDJSbGpjQXhRS1pPdUNlSThBaEQ4QXFKaDNLNF9jQTVreFAwUVJZZ1RnRHJpN3VmRnh2OG5WdXhQQlRyWHR2STRQSlRna0tMTkc?oc=5",
+    "source": "Dealroom",
+    "date": "2026-12-07"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.linkedin.com/in/gabriel-escalona-18bb8b8b/",
+   "https://medicina.uc.cl/extension-y-vinculacion-con-el-medio/extension/noticias/spin-off-uc-c1do1-gana-reconocimiento-internacional-en-londres/",
+   "https://www.df.cl/df-lab/innovacion-y-startups/startup-chilena-de-capacitacion-levanta-capital-con-invexor-para-crecer-en",
+   "https://enlinea.santotomas.cl/mundo-santo-tomas-2/santo-tomas-abordo-los-desafios-de-la-transformacion-digital-y-la-inteligencia-artificial-en-la-educacion-superior/902874/",
+   "https://corfoconecta.cl/articulos/articulo/c1do1-impulsa-formacion-practica-remota-con-ia-gracias-al-programa-innova-alta",
+   "https://tz.linkedin.com/posts/julianvaras_booster-innovation-center-bic-website-activity-6980312171805040640-3gKy"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Conduce",
+  "website": "",
+  "pais": "Venezuela",
+  "ciudad": "",
+  "sector": "Consumo / Marketplace",
+  "descripcion": "Super app automotriz en Venezuela: compra y venta de autos, historial por VIN, subastas, importación desde EE. UU., inspecciones y repuestos.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Ricardo Castrillón",
+    "antecedentes": "Cofundador y co-CEO. Experiencia previa, empresas anteriores y exits: no encontrado."
+   },
+   {
+    "nombre": "Andrés Márquez",
+    "antecedentes": "Cofundador y co-CEO. Experiencia previa, empresas anteriores y exits: no encontrado."
+   }
+  ],
+  "etapa": "seed",
+  "estado_ronda": "cerro_recientemente",
+  "ultima_ronda": "Semilla de US$1M, diciembre 2026, Casa212, Arqos Capital y Epakon Capital (sin lead nombrado)",
+  "traccion": "Más de 311K usuarios, 573 agencias, más de 9K brokers. Ventas mensuales de 9 autos (junio) a 181 (noviembre), US$4,1M ese mes. Ingresos no reportados.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 6,
+   "sector": 11,
+   "modelo": 3,
+   "traccion": 15,
+   "etapa_timing": 8
+  },
+  "tesis_match": "Marketplace con fuerte canal digital en un mercado desatendido, con tracción real y creciente y un ángulo de financiamiento. Cerró su seed hace poco, así que sería seguimiento o follow-on, no una entrada nueva.",
+  "riesgos": "Exposición total a Venezuela (riesgo macro, regulatorio y cambiario), con equipo sin antecedentes verificados y sin datos de ingresos ni de unit economics.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Ricardo y Andrés, soy del equipo de Latin Leap, un VC studio con base en Medellín y CDMX. Vimos el cierre de su semilla y el crecimiento de 9 a 181 autos vendidos al mes, y nos interesa mucho lo que están construyendo en Venezuela. Nos gustaría conocer mejor su trayectoria, los ingresos por transacción y sus planes de expansión. ¿Podemos agendar una llamada corta en las próximas semanas?",
+  "confianza": "media",
+  "score": 43,
+  "fit": 35,
+  "key": "conduce",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Conduce levanta US$1 millón para digitalizar el mercado automotor de Venezuela",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWi1pX0hWUHZ5Rm5yOXFjM0t6RUxGd1JiRXhhRHN3UWtYdENjLTRsTllRdEZKazJRNFJzVEhuT3Q0VW92MmpFcnlOQ0Zkb1lBMG5nMXhxVnNycU0yWUV0SF9VdXNfZldrOGRSa29jUnZScEU5TXJOTm0tTXc4MHd1WUZOd3dsZnR4S0Excmd1ZEZVUGc5enM0MEduaGJzZS1aVjVlVDlTTzRRUG8xZF8wV0l4X2V5cmxxXzNJTWVia2tWSFlDRWRFelhCUWU5Z9IB4gFBVV95cUxOYk9NSDcwNUozeVRfaDlaMmhta3h4SUhCbGdxa0lWdWJLWm80UGRGakRoa2hfNVBReWFKZDI3SDQxdXBxTEJjTXctVWs2b1hfeGR5T2J4REpuZHA3dlIzZ3o5aXdYMHNCMDZZMkEtWHRBSjFXRUFTNGROR2NGYU5FdmQwVWw0UjREb3I2dEcxb2FlbE9SUWNNR3hXRVpUd1l0WERDOFlkeDgxTTZmSjdJd291NllKNjVZT1NTb1FBYml1akZZNFg0YUs1NVJIVDRyMXI1N0x5TjRQUjhZcXpta1F3?oc=5",
+    "source": "Bloomberg Línea",
+    "date": "2026-12-02"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://x.com/BloombergLinea_/status/2128130141117091925",
+   "https://www.linkedin.com/in/rgonzalezin",
+   "https://ecosistemastartup.com/conduce-levanta-us1m-para-digitalizar-autos-en-venezuela/",
+   "https://sceniuslatam.substack.com/p/the-unexpected-fix-for-latams-boring",
+   "https://albertonews.com/nacionales/bloomberg-linea-conduce-levanta-us1-millon-para-digitalizar-el-mercado-automotor-de-venezuela/",
+   "https://albertonews.com/nacionales/conduce-plataforma-para-comprar-y-vender-carros-en-venezuela-elegida-para-recibir-inversion-de-150-000-de-casa212/"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Batera",
+  "website": "https://batera.ai",
+  "pais": "Chile",
+  "ciudad": "Desconocida",
+  "sector": "ClimateTech",
+  "descripcion": "Comercializadora eléctrica con IA propia que opera baterías en sitio para clientes comerciales e industriales, sin costo inicial a cambio de un contrato de suministro.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Cristián Arnolds",
+    "antecedentes": "CEO. Ingeniero UC, MBA Harvard, tres años en BCG Nueva York, ex jefe de transformación digital de Fosis."
+   },
+   {
+    "nombre": "Carlos Vial",
+    "antecedentes": "Ingeniero UC, ex jefe de gabinete del subsecretario de Energía, pasó por Intersect Power. Su cargo varía según la fuente (CFO según Dealroom)."
+   },
+   {
+    "nombre": "Cristóbal Maturana",
+    "antecedentes": "Ingeniero UC, ex Enode (demanda flexible, Noruega). Taram lo lista como COO."
+   }
+  ],
+  "etapa": "seed",
+  "estado_ronda": "cerro_recientemente",
+  "ultima_ronda": "US$1,1M seed anunciada el 4 de diciembre de 2026, liderada por Taram Capital con Reciprocal, Plug and Play, Add Ventures y ángeles sin nombrar",
+  "traccion": "Aún en etapa piloto, con pruebas sin costo. 25 conversaciones avanzadas. No hay clientes pagos ni ingresos reportados. Licencia de comercializadora pendiente. Solo opera en Chile.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 19,
+   "sector": 8,
+   "modelo": 2,
+   "traccion": 5,
+   "etapa_timing": 8
+  },
+  "tesis_match": "El equipo de tres es completo y complementario, con perfil sólido en estrategia, política energética y tecnología, y la IA aplicada encaja con la ambición del fondo. Sin embargo, la energía C&I queda lejos de los patrones del portafolio (fintech pyme, comercio pequeño, e-commerce) y la ronda seed ya está cerrada.",
+  "riesgos": "Sin ingresos ni clientes pagos, con licencia regulatoria pendiente y un negocio intensivo en capital (baterías sin costo inicial) lejos del núcleo de la tesis.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Cristián, te escribo del equipo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Vimos el anuncio de su seed de US$1,1M y nos interesó el enfoque de operar baterías con IA para clientes libres en Chile. Aunque la energía no es nuestro foco principal, nos gustaría conocer cómo avanzan los pilotos y la licencia de comercializadora. ¿Te parece una llamada corta en las próximas semanas?",
+  "confianza": "media",
+  "score": 42,
+  "fit": 34,
+  "key": "batera",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Batera Raises $1.1M Seed to Scale AI-Run Battery Storage in Chile",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50djZRYW9vbnpvTEUzVmtvWGp1MWYwNkVFTDBQUFU2OXcwUnY0VndEUC1WZXdYOGx6Z3l1VFBTR2hueDJNa2pURnZYVGEtMzVLMWF6VUcwOC1RaWow0gFcQVVfeXFMTnR2NlFhb29uem9MRTNWa29YanUxZjA2RUVMMFBQVTY5dzBSdjRWd0RQLVZld1g4bHpneXVUUFNHaG54Mk1ralRGdlhUYS0zNUsxYXpVRzA4LVFpajA?oc=5",
+    "source": "Ventureburn",
+    "date": "2026-12-06"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.df.cl/df-mas/coffee-break/batera-startup-de-tres-ingenieros-uc-levanto-us-1-1-millones-con-taram",
+   "https://ecosistemastartup.com/batera-startup-chilena-de-baterias-levanta-us11m/",
+   "https://dealroom.co/news/179142-batera-raises-1-1m-seed-to-scale-ai-run-battery-storage-in-chile/",
+   "https://startupchile.org/en/blog/big-12-get-to-know-the-new-batch/",
+   "https://www.taramcapital.com/companies/batera",
+   "https://justraised.io/rounds/3917"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "en_portafolio": false
+ },
+ {
   "nombre": "Neolift",
   "website": "https://neolift.com.ar",
   "pais": "Argentina",
@@ -3548,6 +4037,12 @@
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd245bUZaQi1xbkM2Uld1V00zMDZqOGJhTms5Q1d1eW14MjVRN1Y1Sng4NGpIeTdKM2JrWTdmam5Udmc0Yy1KVXlVUmRsSERxSk5rUjZSTmpUR2tlejJ1d1FhZ1UzZnlkdVpGaVprMnZPeWlkYnByOVYzZVJRckdhS3gzNXNPWS1nZ180N3dGb2cyRHB6UGJ4dVN3a2RKZ2lnZDQ4TlcxYw?oc=5",
     "source": "Dealroom",
     "date": "2026-11-27"
+   },
+   {
+    "title": "Stilo raises $765K to expand in Mexico",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaUVZEVEI5QV9HUy1ZSXJ6RmlHSUJscW1iWWhtNUlmSU5JSm5nZU1wazlnb05XZ2lhMUxJVG5vQkZraHMwWFZjblFfSHA5Sk8zY0VXbUI1WGR4WmhDVUhCN3h3QkV5ZmxTSlQwZw?oc=5",
+    "source": "LatamList",
+    "date": "2026-12-01"
    }
   ],
   "fuentes_investigacion": [
@@ -3559,7 +4054,7 @@
    "https://www.24horas.cl/tendencias/tecnologia-y-ciencias/lanzan-primer-grupo-de-influencers-chilenos-creados-con-ia"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-08",
   "en_portafolio": false
  },
  {
@@ -3732,6 +4227,12 @@
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYzdrR3VmMC1NTGFHbXRXUzR0X2c0V0xhQjVKbTBMdVlMcUZ6X1BUeGdnNXA4ckVGZE9PaU95SS1sakFjRE9TV0NlME9zNTBxbXUwMzVKbXRIbHMwRnlQV2d5NlhNNDVvOVM4TkZ0YXE4WkZ2aVNmZ0V3eGdNTDZEMUxyWFIzTlFyRk0zSnlsR1lZYURJUEdhcDlqZUhCbXJ2TDlmT0tXX0NjU19LdDIxN2FrUFEtNG8?oc=5",
     "source": "Dealroom",
     "date": "2026-11-14"
+   },
+   {
+    "title": "Startup boliviana de dólares digitales Peso cierra ronda presemilla de USD 3 millones liderada por Tether",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN1RyMVZoZm1EdDRCdEE4bHgybE5SRzIzdTFyY3VDU3BSOThEMjJDU3RrXzM3ZjB5dWp4cmhpV0F6dEVpdjhLVFluUXNJekotZjA4OU5tamhjR1g2aEo1aG5HT080ZFZvUnNXZlRUY2xSNzQ4c0VKcVVLNlhXRkFxRWxnNl9rZm9NbFRYQzN4S183aHlLWjdzSU9yVFByVzdHOGg5blUxZ1RhRUVYWk95cjRaQWRmdmVwSng3dUdjV1dGd2tTVlRIWA?oc=5",
+    "source": "El Mundo Bolivia",
+    "date": "2026-12-03"
    }
   ],
   "fuentes_investigacion": [
@@ -3743,7 +4244,7 @@
    "https://cryptobriefing.com/tether-backs-peso-usdt-payments-latin-america/"
   ],
   "first_seen": "2026-10-23",
-  "last_seen": "2026-11-16",
+  "last_seen": "2026-12-08",
   "en_portafolio": false
  },
  {
@@ -4327,6 +4828,69 @@
   "en_portafolio": false
  },
  {
+  "nombre": "Landi",
+  "website": "landiamano.com",
+  "pais": "Argentina",
+  "ciudad": "Córdoba",
+  "sector": "Consumo / Marketplace",
+  "descripcion": "Marketplace de piezas hechas a mano (decoración, hogar, accesorios, arte, regalos) que usa IA para organizar el catálogo, mejorar la búsqueda y cruzar intereses.",
+  "modelo_comparable": "El Etsy de LATAM (inferencia, no verificada)",
+  "fundadores": [
+   {
+    "nombre": "Candelaria Abdala",
+    "antecedentes": "Cofundadora y CEO; proyecto surgido en el ámbito universitario. Sin experiencia previa ni exits encontrados."
+   },
+   {
+    "nombre": "Sebastián Gutiérrez",
+    "antecedentes": "Compañero del proyecto universitario; sin antecedentes encontrados."
+   }
+  ],
+  "etapa": "pre-seed",
+  "estado_ronda": "sin_info",
+  "ultima_ronda": "sin info",
+  "traccion": "20 vendedores actualmente; meta de 150 creadores en 2027. Sin datos de clientes, ventas ni crecimiento. Premio del público en IE Venture Day Madrid 2026.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 8,
+   "sector": 10,
+   "modelo": 5,
+   "traccion": 4,
+   "etapa_timing": 10
+  },
+  "tesis_match": "Marketplace de consumo con canal digital y capa de IA, lo que toca el patrón de e-commerce del portafolio, y modelo tipo Etsy encaja con el ADN Rocket. Sin embargo, es muy temprano y el equipo no muestra experiencia operativa.",
+  "riesgos": "Equipo universitario sin experiencia operativa verificada, sin tracción comercial real (solo 20 vendedores) y marketplace de nicho con difícil problema de huevo y gallina y bajo ticket.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Candelaria, felicitaciones por el reconocimiento del público en el IE Venture Day Madrid. En Latin Leap invertimos en pre-seed y seed en LATAM, y nos interesa lo que construyen con Landi. Nos encantaría conocer cómo avanza la base de vendedores, las ventas y sus planes de levantar capital. ¿Tendrías 20 minutos para una llamada en las próximas semanas?",
+  "confianza": "baja",
+  "score": 37,
+  "fit": 27,
+  "key": "landi",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Landi, la startup cordobesa favorita del público en Madrid",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWmtxNC1aYnBpMmJHSnZ6TWt5ZWZDQ0h4VTR5a05sMjFaT0JFdS1LS0N0b2hRcUZSVXdmYmNJOXd5bGdEM29pb1VzaHFHX3pPMEFWMWdsMU9MS2hwODRPQU04UnFvYkJrUkRPRnpOWDRqVEpMZ2JUNzA2X0U0c2lyZ3hGNnF3ZHZMYlRmWWhqOGR4QQ?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-03"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.iprofesional.com/management/470783-una-startup-argentina-fue-elegida-la-favorita-el-publico-emprendedor-espanol",
+   "https://ecosistemastartup.com/landi-la-startup-cordobesa-favorita-del-publico-en-madrid/",
+   "https://ecosistemastartup.com/landi-startup-cordobesa-premiada-en-madrid-con-ia/",
+   "https://ecosistemastartup.com/landi-marketplace-artesanal-argentino-premiado-en-madrid/",
+   "https://prensamercosur.org/2026/12/03/landi-la-startup-cordobesa-favorita-del-publico-en-madrid/",
+   "https://www.ottw.es/ottw/portfolio-item.php?idmoto=8720"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "en_portafolio": false
+ },
+ {
   "nombre": "NexEnzymes",
   "website": "nexenzymes.bio",
   "pais": "Chile",
@@ -4605,6 +5169,69 @@
   ],
   "first_seen": "2026-12-01",
   "last_seen": "2026-12-01",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Vesicly",
+  "website": "",
+  "pais": "Argentina",
+  "ciudad": "Buenos Aires",
+  "sector": "HealthTech",
+  "descripcion": "Parche de hidrogel con exosomas de células madre mesenquimales, bioimpreso en 3D, para heridas dérmicas graves; también planea vender su plataforma de producción de exosomas.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Mikele Amondarain",
+    "antecedentes": "CEO y cofundadora; doctorado en la UBA y el Instituto FLENI; sin experiencia empresarial ni exits documentados."
+   },
+   {
+    "nombre": "Carlos Luzzani",
+    "antecedentes": "Cofundador y director de tesis de la CEO; perfil científico; sin experiencia operativa documentada."
+   }
+  ],
+  "etapa": "pre-seed",
+  "estado_ronda": "levantando",
+  "ultima_ronda": "Sin ronda formal previa confirmada: fondos públicos y ángeles argentinos; datos contradictorios (US$47K no dilutivos de Start-Up Chile según Yahoo; US$15.3K según PitchBook)",
+  "traccion": "Sin clientes ni ingresos. Etapa preclínica, sin pruebas en humanos. Solo apoyos de aceleradoras y programas (Start-Up Chile, Tec de Monterrey).",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 9,
+   "sector": 4,
+   "modelo": 0,
+   "traccion": 1,
+   "etapa_timing": 20
+  },
+  "tesis_match": "Está en timing ideal (primera ronda pre-seed en cierre) y es de origen argentino. Por lo demás encaja poco: es biotecnología preclínica, lejos del patrón de fintech, comercio, IA/SaaS o e-commerce del portafolio.",
+  "riesgos": "Biotech preclínica con ciclos largos de I+D, regulación y capital intensivo, con un equipo solo científico y sin tracción comercial, no es una apuesta con cheques de US$250-500K.",
+  "accion": "descartar",
+  "mensaje_contacto": "Hola Mikele, soy del equipo de Latin Leap. Vimos que Vesicly está cerrando su primera ronda y el trabajo con exosomas e hidrogeles nos parece muy interesante. Invertimos sobre todo en tecnología comercial para LATAM (fintech, comercio, IA), así que probablemente no seamos el inversor adecuado para una biotech preclínica. Nos encantaría seguir su avance y, si hace falta, conectarla con fondos de ciencia o deep tech.",
+  "confianza": "media",
+  "score": 34,
+  "fit": 14,
+  "key": "vesicly",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Vesicly: el parche de exosomas argentino busca ronda",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONnY3R1hQb0xFaVdMZU1Xb3Y2OW45aFdmX25WLVpBVDhSVm4yVVY1WHVud3IxOTJMbE41S28xLWd3YjZjbm1fLXlYZ2tCMFlfSW9ibW1MMXdIV2xTOVlpOE1wVXdwZ2Nzc0cxbi1lSGxscy1DQ0JFeU5DRlEyVU5FYnhYUlN1dU1sQVE?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-06"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.cadena3.com/noticia/la-argentina-posible/una-cientifica-argentina-creo-una-curita-futurista-que-busca-ayudar-al-cuerpo-a-regenerarse_601739",
+   "https://ecosistemastartup.com/vesicly-el-parche-de-exosomas-argentino-busca-ronda/",
+   "https://conecta.tec.mx/en/node/165696",
+   "https://kchcomunicacion.com/2026/05/13/de-coronel-pringles-a-monterrey-cientifica-argentina-crea-curita-regenerativa-que-gana-beca-draper/",
+   "https://www.lavozdelpueblo.com.ar/mikele-amondarain-acelera-su-startup-biotecnologica",
+   "https://www.canal26.com/bienestar-y-salud/2026/11/09/tiene-33-anos-es-argentina-y-creo-una-curita-futurista-que-busca-regenerar-la-piel-la-conmovedora-historia-familiar-detras-de-su-invento/"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
   "en_portafolio": false
  },
  {
@@ -5967,6 +6594,65 @@
   ],
   "first_seen": "2026-12-01",
   "last_seen": "2026-12-01",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Ualá",
+  "website": "https://www.uala.com.ar",
+  "pais": "Argentina",
+  "ciudad": "Buenos Aires",
+  "sector": "Fintech",
+  "descripcion": "Neobanco 100% digital con tarjetas, préstamos, inversiones, seguros y adquirencia para comercios en Argentina, México y Colombia, con licencias bancarias.",
+  "modelo_comparable": "El Nubank de Argentina",
+  "fundadores": [
+   {
+    "nombre": "Pierpaolo Barbieri",
+    "antecedentes": "Fundador y CEO; economía e historia en Harvard, posgrado en Cambridge; director ejecutivo de Greenmantle. Exits previos no encontrados."
+   }
+  ],
+  "etapa": "series-a-o-mas",
+  "estado_ronda": "cerro_recientemente",
+  "ultima_ronda": "Marzo 2026: ~US$195M liderados por Allianz X, valuación US$3.200M (Stone Ridge, Tencent, Soros, D1); Serie E nov. 2024 por US$300-366M",
+  "traccion": "Ingresos por intereses de préstamos crecieron 163% en 2025 (US$69,5M a US$183,2M); pérdida de US$232,1M en 2025; operación en tres países con licencias bancarias.",
+  "filtros": {
+   "geografia": true,
+   "etapa": false,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 12,
+   "sector": 14,
+   "modelo": 6,
+   "traccion": 18,
+   "etapa_timing": 0
+  },
+  "tesis_match": "Fintech para segmentos desatendidos en LATAM hispanohablante, pero está en etapa de crecimiento tardío (Serie E+), muy lejos del pre-seed/seed y de los cheques de US$250-500K de Latin Leap.",
+  "riesgos": "Etapa incompatible: ronda de US$195M a valuación de US$3.200M tras Serie E; no hay posibilidad de entrada.",
+  "accion": "descartar",
+  "mensaje_contacto": "Hola Pierpaolo, seguimos con admiración el crecimiento de Ualá en Argentina, México y Colombia. En Latin Leap invertimos en pre-seed y seed en LATAM, por lo que hoy no encajamos con su etapa. Nos encantaría mantenernos en contacto y, si algún día surgen spin-offs o founders de su ecosistema con nuevos proyectos, con gusto conversar.",
+  "confianza": "alta",
+  "score": 30,
+  "fit": 20,
+  "key": "uala",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Uala - 2026 Funding Rounds & List of Investors",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdUx6THR0RG4zUmY2UWJwdDRNcGVYUDZ3ZExuV2ZBX2lROWlOYjlNVk9YR01IM3RRV0NySjdhdk9XUDlESnNHNm9hRnpGcVJUUWVkeHRHbWlidTZhSGNwWEs3WkZxVDltNlhrV1JKYzIzM1drNklET1VmTktDbGJDeTVQREJFam85VE1fN0pxNWJOcjZUajNiNVVUSVhBTWJZWThOaHNB?oc=5",
+    "source": "Tracxn",
+    "date": "2026-12-03"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://es.investing.com/news/stock-market-news/la-fintech-argentina-uala-logra-168-millones-de-euros-en-una-ronda-de-financiacion-3546616",
+   "https://www.bloomberg.com/news/articles/2026-03-04/uala-cierra-ronda-de-us-195-millones-liderada-por-allianz",
+   "https://www.uala.com.ar/prensa/uala-cierra-ronda-195-millones",
+   "https://www.forbesargentina.com/negocios/uala-levanta-us195-millones-redobla-competencia-financiera-america-latina-n87188",
+   "https://www.infobae.com/espana/agencias/2024/11/11/la-fintech-argentina-uala-capta-300-millones-de-dolares-en-ronda-liderada-por-allianz/",
+   "https://www.bloomberglinea.com/latinoamerica/argentina/tether-invierte-en-la-fintech-argentina-uala-y-refuerza-su-apuesta-por-america-latina/"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
   "en_portafolio": false
  },
  {

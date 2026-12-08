@@ -1,6 +1,6 @@
-# Dealflow Latin Leap — 2026-12-01
+# Dealflow Latin Leap — 2026-12-08
 
-Esta corrida: **3 deals calificados nuevos** (fit ≥ 38/80), **1 de prioridad** (fit ≥ 45/80). Se investigaron 10 startups de 117 artículos.
+Esta corrida: **2 deals calificados nuevos** (fit ≥ 38/80), **1 de prioridad** (fit ≥ 45/80). Se investigaron 10 startups de 121 artículos.
 
 Últimos 30 días: **13 deals calificados** = **+21.7%** sobre el baseline de 60/mes (meta: +10%). Calificado = en tesis, nuevo para el fondo y al menos tan afín como su inversión menos afín.
 
@@ -8,33 +8,33 @@ Dashboard completo: https://rodrigomaza.github.io/latin-leap-scout/
 
 ## Prioridad
 
-### Zapia — fit 55/80 · Seguimiento
-Asistente de IA dentro de WhatsApp para tareas cotidianas y financieras; Zapia Max compara precios en varios sitios y ejecuta la compra.
+### Roma AI — fit 46/80 · Seguimiento
+Plataforma para que empresas creen, operen y gobiernen agentes de IA conectados a calendarios, pagos y catálogos, con cobro por volumen de conversaciones.
 
-- **Por qué encaja:** Equipo de primer nivel con experiencia en e-commerce (Tiendamia), un exit en IA (MonkeyLearn) y talento de Google; encaja con la ambición de liderar en IA y con el ADN de e-commerce del fondo. El canal WhatsApp y las compras con agentes de IA son un ángulo atractivo para LATAM.
-- **Fundadores:** Juan Pablo Pereira (CEO; fundador y ex CEO de Tiendamia (e-commerce cross-border). Resultado del exit no confirmado.), Nicolás Loeff (CTO; ex líder de IA en Google Cloud, PhD en machine learning.), Martín Alcalá Rubí (Chairman; cofundó MonkeyLearn (adquirida por Medallia) y Tryolabs.), Juan Olloniego (Cofundador; sin detalle de antecedentes en la investigación.), Pablo Rodríguez-Bocca (Cofundador; sin detalle de antecedentes en la investigación.)
-- **Ronda:** US$5M en ago 2023, liderada por Factory HQ. Sin info de rondas posteriores. · **Tracción:** Ranking de compras donde supera a ChatGPT (prensa, nov 2026). Sin cifras de usuarios ni ingresos; el servicio es gratuito y sin monetización.
-- **Riesgo:** Sin monetización ni ingresos visibles, y con una ronda de US$5M de 2023 puede estar ya fuera de la ventana pre-seed/seed y del tamaño de cheque de Latin Leap.
-- **Fuente:** [Zapia, la startup uruguaya que supera a ChatGPT en compras](https://news.google.com/rss/articles/CBMikgFBVV95cUxNMTJ1eW4tRnNCbmwwUGNNbkcySlJMOVJpRVRIUmprdEVlaGhwMl9IbWdsQldPYUhKVmdER0ZtLWthSzRzcXFteDZZZFRfekRERkdDRVNjV3o4ZFJPaGlXNWdncWN3OFNlNnlneGl5QnpCaDFqRDUwNTY5RndHd2hQTXJ5M2NBV19yWkVNM1luSjVtZw?oc=5)
+- **Por qué encaja:** Es IA aplicada / SaaS B2B en LATAM, el sector donde Latin Leap quiere liderar, y la lidera un CEO con experiencia operativa en retail. Ya cerró su seed, así que encaja como seguimiento o follow-on, no como nuevo cheque inicial.
+- **Fundadores:** Richard Barbera (CEO y cofundador; años construyendo asistentes conversacionales para retailers como Cencosud; concibió la empresa en febrero de 2025.), Javier Hernández (Cofundador; rol y experiencia previa no encontrados.), Benjamín De Oto (Cofundador; rol y experiencia previa no encontrados.)
+- **Ronda:** Seed de US$1,2M, agosto 2026, liderada por Invexor Venture Partners, con el ángel Ramón Heredia · **Tracción:** Más de 50 empresas y más de 500.000 mensajes al mes; clientes regulados en banca, seguros, salud y retail, sobre todo en Chile. ARR no informado.
+- **Riesgo:** El seed de US$1,2M ya está cerrado y lo lideró Invexor, así que hay poco espacio para entrar; además faltan ARR, perfil de los otros cofundadores y diferenciación frente a otras plataformas de agentes.
+- **Fuente:** [Roma AI: startup chilena de agentes IA suma a Invexor](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUXBBcnl4aFEtejZJcXE2NjBiWkM0N1QtM2tyZTJNSVh0Z3RneU13akpPRFhXY0hCbExPajZORjU3QzA2UnFSRFdXTlJlb0dSOVBtSllFMlplSkxXbGk0ZWViSlpFcUw1bHJKbXdxTDhTTDJvc1BhOGEweFpmS3dKWGcwMDk2dXlCbGxV?oc=5)
 
 ## Calificados
 
 | Fit | Startup | País | Sector | Acción |
 |---:|---|---|---|---|
-| 43 | [Ninja Hubs](https://www.ninjahubs.cl) | Chile | Logística / Movilidad | Seguimiento |
-| 40 | [Boe](https://boe.cl) | Chile | HealthTech | Seguimiento |
+| 41 | Narpi | Uruguay | Fintech | Seguimiento |
 
 ## En tesis, bajo el piso
 
-- Stilo (Chile, fit 34): Fundadores con poca trayectoria verificable, sin ingresos ni crecimiento reportados, y el titular de 'influencers virtuales con IA' contradice las fuentes.
-- Andén (Argentina, fit 29): Equipo sin perfil técnico evidente ni exits, con roles de CEO poco claros, sin tracción verificable y con una valuación pre-money de US$20M alta para pre-seed.
-- Tumi Robotics (Perú, fit 29): Sin información de fundadores, ronda ni etapa; con 10 años de operación y modelo intensivo en hardware, puede estar más allá de seed o no ser un negocio de VC studio.
-- MIDDA (Chile, fit 23): El negocio parece de proyectos a medida (hardware y software) con poca escalabilidad, sin modelo de cobro claro y con mercado concentrado en Chile.
+- Agentlyx AI (Argentina, fit 35): Equipo con poca trayectoria operativa verificable (CEO sin antecedentes encontrados), tracción sin cifras y posible confusión entre IA médica y recepción dental, además de homónimos.
+- C1DO1 (Chile, fit 35): Ronda de US$2,5M recién cerrada con lead institucional, el equipo fundador tiene perfil clínico/académico sin scale-up de la región ni exits, y la tracción no está cuantificada en ingresos.
+- Conduce (Venezuela, fit 35): Exposición total a Venezuela (riesgo macro, regulatorio y cambiario), con equipo sin antecedentes verificados y sin datos de ingresos ni de unit economics.
+- Batera (Chile, fit 34): Sin ingresos ni clientes pagos, con licencia regulatoria pendiente y un negocio intensivo en capital (baterías sin costo inicial) lejos del núcleo de la tesis.
+- VeciGo (Argentina, fit 30): Fundador único sin trayectoria verificada, ronda de solo US$100K con ángeles (por debajo del cheque del fondo) y monetización de una red social barrial sin ingresos probados.
+- Landi (Argentina, fit 27): Equipo universitario sin experiencia operativa verificada, sin tracción comercial real (solo 20 vendedores) y marketplace de nicho con difícil problema de huevo y gallina y bajo ticket.
 
 ## Descartadas
 
-- NexEnzymes (Chile): Equipo científico-académico sin experiencia comercial ni exits, en un negocio de manufactura de laboratorio muy distinto al foco digital del fondo, con ingresos sin verificar.
-- Pimentón (Argentina): Es un modelo de servicios (fee por gestión) sin software propio, por lo que no cumple el filtro de base tecnológica y es poco escalable; además no hay datos de ronda ni de ingresos.
-- SEMQ (Argentina): El mercado objetivo y los clientes están en EE.UU., la ronda ya está cerrada con inversores de Silicon Valley y no hay evidencia de ingresos ni precios.
+- Ualá (Argentina): Etapa incompatible: ronda de US$195M a valuación de US$3.200M tras Serie E; no hay posibilidad de entrada.
+- Vesicly (Argentina): Biotech preclínica con ciclos largos de I+D, regulación y capital intensivo, con un equipo solo científico y sin tracción comercial, no es una apuesta con cheques de US$250-500K.
 
-_Costo estimado de esta corrida: US$1.14_
+_Costo estimado de esta corrida: US$0.95_
