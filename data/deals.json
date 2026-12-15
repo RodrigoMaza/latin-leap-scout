@@ -202,6 +202,73 @@
   "en_portafolio": true
  },
  {
+  "nombre": "Cedalio",
+  "website": "cedalio.com",
+  "pais": "Argentina",
+  "ciudad": "sin info",
+  "sector": "IA / SaaS B2B",
+  "descripcion": "Agentes de IA que automatizan cuentas por pagar y finanzas de empresas medianas y grandes: extraen facturas, validan y cargan datos en el ERP.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Luciana Reznik",
+    "antecedentes": "CEO. Cofundó Wolox y la vendió a Accenture en 2021 (monto no divulgado)."
+   },
+   {
+    "nombre": "Nico Magni",
+    "antecedentes": "Cofundador; desarrolló Wolox junto a Reznik. Rol específico no encontrado."
+   },
+   {
+    "nombre": "Guido Marucci Blas",
+    "antecedentes": "Cofundador; desarrolló Wolox junto a Reznik. Rol específico no encontrado."
+   }
+  ],
+  "etapa": "seed",
+  "estado_ronda": "sin_info",
+  "ultima_ronda": "Reportada: US$500K seed el 1 oct 2023 (Caplight, no verificado); pasó por Y Combinator; inversor confirmado Guillermo Rauch (Vercel). Otros inversores sin confirmar.",
+  "traccion": "Más de 10 grandes clientes en la región (Banco Galicia, Ambev, La Segunda Seguros); primeros clientes en Chile y un proyecto gubernamental en Centroamérica. Ingresos no divulgados.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 25,
+   "sector": 17,
+   "modelo": 2,
+   "traccion": 13,
+   "etapa_timing": 6
+  },
+  "tesis_match": "Fundadores con exit previo y experiencia técnica y operativa, en IA aplicada B2B con clientes enterprise reales, que encaja con la ambición de liderar en IA. Pivotó desde blockchain y ya tiene tracción con clientes grandes.",
+  "riesgos": "No hay señal de que estén levantando, y el dato de la ronda es contradictorio; pueden estar más cerca de una Serie A que de un seed, sin ingresos verificados ni modelo de cobro claro.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Luciana, soy del equipo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Nos llamó la atención lo que están construyendo con agentes de IA para cuentas por pagar, y que ya trabajen con clientes como Galicia y Ambev. Nos encantaría conocer cómo va el crecimiento y si tienen planeado abrir una ronda próximamente. ¿Te parece una llamada corta de 20 minutos?",
+  "confianza": "media",
+  "score": 63,
+  "fit": 57,
+  "key": "cedalio",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Cedalio, la startup argentina que usa IA para automatizar finanzas de grandes empresas",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRDU5Sy10NVNEeHBNX3JNU055OE9SckxYMWxsYWVuR1pzamt6anMzaWlrSHdnczVnakwzS1djUlo1bFNidm56cERSMEZmZnMtOVhuUW01LXRqNF9GT1FDTG0wdWd2WGo4ZFVpX045Z1l5MVV6UDQwRFRwNFVMNDFaZ2R6bWtZQm9FM3BGVk9BVW5WYjhKbW1hRlhmUFRVRDN1TWh5SFRNNXFyVERkUDFSYkRRU1hNVHBKYTJZcmdlVUbSAcYBQVVfeXFMTjFlVmRaSXZyalo4NFE2OHBvSTZtTFY0WU9hSm1tMUJmc1dydE5KZHRxeW5YcTJyQ0dzMTVPUnVBMXhfQl9Cd21MenFfUHl2OTFhdG9aWkUyWUc5Zm5jeExHWDdpZk1zdFcxaE9mS05mT1NHYUFUX0pjclRMRUtBR3BjQjlDUzJqMGFjOS1XS1ZxVjJXeVVRSHpFRWR1Nm9MR0FKbGg2NU1xY0Q3UmxvSFkwY09mRmlIdW82a0kwUVE0aWkzOHRB?oc=5",
+    "source": "iProUP",
+    "date": "2026-12-10"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.iproup.com/startups/73884-cedalio-la-startup-argentina-que-usa-ia-para-automatizar-finanzas-de-grandes-empresas",
+   "https://mercado.com.ar/tecnologia/cedalio-presenta-en-argentina-agentes-de-ia-para-automatizar-cuentas-por-pagar-empresarias",
+   "https://www.cronista.com/infotechnology/entreprenerds/despues-de-venderle-su-empresa-a-accenture-volvio-a-empezar-de-cero-su-nueva-startup-automatiza-las-finanzas-de-grandes-empresas-con-ia/",
+   "https://ecosistemastartup.com/cedalio-la-startup-argentina-que-procesa-facturas-por-us1/",
+   "https://diariomendozasur.com/tendencias/despues-de-venderle-su-empresa-a-accenture-volvio-a-empezar-de-cero-su-nueva-startup-automatiza-las-finanzas-de-grandes-empresas-con-ia",
+   "https://www.forbesargentina.com/innovacion/hoy-todos-estamos-cero-mirada-una-emprendedora-argentina-sobre-nuevo-silicon-valley-n101895"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "en_portafolio": false
+ },
+ {
   "nombre": "Fina",
   "website": "",
   "pais": "Venezuela",
@@ -1547,6 +1614,77 @@
   "en_portafolio": false
  },
  {
+  "nombre": "Quipu",
+  "website": "https://quipu.com.co",
+  "pais": "Colombia",
+  "ciudad": "Bogotá",
+  "sector": "Fintech",
+  "descripcion": "Fintech de impacto que construye el buró de crédito de la economía informal con scoring de IA y datos alternativos para dar crédito a microempresarios sin historial.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Mercedes Bidart",
+    "antecedentes": "CEO; tesis de maestría en el MIT. Otra experiencia operativa o exits: no encontrado."
+   },
+   {
+    "nombre": "Viviana Siless",
+    "antecedentes": "CTO y cofundadora. Trayectoria previa no encontrada."
+   },
+   {
+    "nombre": "Juan Cristóbal Constain",
+    "antecedentes": "Cofundador. Experiencia previa no encontrada."
+   },
+   {
+    "nombre": "Eduardo Carrasquilla",
+    "antecedentes": "Cofundador. Experiencia previa no encontrada."
+   }
+  ],
+  "etapa": "seed",
+  "estado_ronda": "cerro_recientemente",
+  "ultima_ronda": "Pre-Serie A de US$1,1M en equity liderada por Impacta VC (US$300K), con Decelera, Vertical Partners, Corteza Capital y Comfama (mar 2026); Compensar se suma en dic 2026. Total levantado ~US$4,6M.",
+  "traccion": "Cifras inconsistentes: scoring a más de 300.000 usuarios y más de US$7M prestados (2026); Sinergia reporta más de US$10M en más de 40.000 negocios. Alianzas con Nequi, Claro y Bancóldex. Ingresos sin dato.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 14,
+   "sector": 17,
+   "modelo": 3,
+   "traccion": 14,
+   "etapa_timing": 6
+  },
+  "tesis_match": "Fintech para segmentos desatendidos (microempresarios informales) con IA aplicada, muy cerca de Morado y Cubo en el portafolio. Tiene equipo completo con CTO y tracción real en Colombia.",
+  "riesgos": "Está más avanzada que un seed típico (pre-Serie A, ~US$4,6M levantados, ronda recién cerrada y próxima ronda en 2027), y no hay claridad sobre ingresos, unit economics, calidad de cartera ni cifras de tracción consistentes.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Mercedes, soy del equipo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en fintech para pymes y segmentos desatendidos. Nos llamó la atención lo que están construyendo en scoring con IA y datos alternativos para la economía informal, y felicitaciones por la entrada de Compensar. Nos encantaría conocer mejor la tracción, la calidad de cartera y sus planes de expansión regional. Si les parece, podemos tener una llamada corta y mantenernos cerca de cara a su próxima ronda.",
+  "confianza": "baja",
+  "score": 54,
+  "fit": 48,
+  "key": "quipu",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Fintech Quipu suma a Compensar como inversionista para ampliar el acceso al crédito en Colombia",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeWtVdUtXYVdhU0syME15LUNyZnFkNHIxS1dSRjJxMkFTYngzU2V3TUZrb19KZ0E5SU9TcVdKLVhXd0xjQmFfSkwyVk9ORTJ0X3o4NTFxUEduZnJvbHF2Wnh3NC1RY3ZEZVRqSkdHY2hscERLNzRVLUR0dElEbzFKMUZqaHBBSDF0SEc2Qll5MjRWcHF4NHVwOC1zMU1KTlRJY1hXeUlLWXdTUk9tT1R6cXRLdnJwemFkbzdMMHV1akVpcWVxOFBaLWRpcGE?oc=5",
+    "source": "Latam Fintech Hub",
+    "date": "2026-12-15"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.latamfintech.co/articles/fintech-colombiana-quipu-cierra-ronda-pre-serie-a-de-us-1-1m-para-democratizar-el-acceso-al-credito-a-micronegocios-en-latam",
+   "https://www.latamfintech.co/articles/quipu-fintech-colombiana-de-credito-digital-recauda-us-1-5m-para-expandirse-y-facilitar-el-acceso-a-financiamiento-en-el-pais",
+   "https://forbes.co/2026/03/04/emprendedores/fintech-colombiana-quipu-obtiene-us1-1-millones-en-inversion-liderada-por-impacta-vc",
+   "https://colombiafintech.co/2026/02/13/impacta-vc-invierte-us-300k-en-fintech-quipu-colombia/",
+   "https://www.contxto.com/es/fintech/la-startup-colombiana-quipu-cierra-ronda-pre-serie-a-de-11-millones-millones-de-dolares/",
+   "https://startupslatam.com/quipu-cierra-ronda-pre-serie-a-de-us11-millones-y-acumula-us46-millones-en-capital-total-levantado/"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "en_portafolio": false
+ },
+ {
   "nombre": "Roma AI",
   "website": "https://teamroma.ai",
   "pais": "Chile",
@@ -2199,6 +2337,75 @@
   ],
   "first_seen": "2026-10-23",
   "last_seen": "2026-11-02",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Satellite Miner",
+  "website": "",
+  "pais": "Argentina",
+  "ciudad": "",
+  "sector": "Otro",
+  "descripcion": "Procesa imágenes satelitales de radar y ópticas con modelos propios para identificar zonas de exploración minera y minerales, sobre todo tierras raras.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Matías Perco",
+    "antecedentes": "Estudió política espacial argentina desde 2018 en una maestría en Estrategia y Geopolítica; sin experiencia operativa ni exits conocidos."
+   },
+   {
+    "nombre": "Nancy Esteban",
+    "antecedentes": "Socia al 50%; experiencia previa y estudios no encontrados."
+   }
+  ],
+  "etapa": "pre-seed",
+  "estado_ronda": "levantando",
+  "ultima_ronda": "sin info (sin ronda externa; fundadores aportaron más de US$500K de la venta de propiedades; negocian pre-seed)",
+  "traccion": "Más de 20 estudios y clientes en Argentina, Bolivia y Chile; 1,8 millones de hectáreas analizadas; equipo de seis personas. Ingresos y crecimiento sin datos.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 11,
+   "sector": 9,
+   "modelo": 2,
+   "traccion": 9,
+   "etapa_timing": 20
+  },
+  "tesis_match": "Está en pre-seed y negocia ronda ahora, con base tecnológica (IA/geoespacial) y tracción temprana multi-país. Los fundadores se la juegan con capital propio, aunque el sector (minería/deep tech) queda lejos del portafolio.",
+  "riesgos": "Equipo sin experiencia operativa o técnica verificada y sector de exploración minera con ciclos de venta largos, sin encaje claro con el portafolio.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Matías, soy del equipo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Vimos la historia de Satellite Miner y nos llamó la atención que hayan puesto capital propio y ya tengan más de 20 estudios en tres países. Nos encantaría conocer mejor al equipo, el modelo de ingresos y cómo van con la ronda pre-seed. ¿Tendrías 30 minutos esta semana o la próxima?",
+  "confianza": "media",
+  "score": 51,
+  "fit": 31,
+  "key": "satelliteminer",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Vendieron sus propiedades, invirtieron más de US$ 500.000 y crearon una startup argentina que busca minerales desde el espacio",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPWHlFRDc4NlJqN2VQSXBCN2U2dWZUUzdYTUpwVkNFM2tEYmNRakFrc29najdlN3FJNnFqZEh1QnBIeEFUdVJqNzNfbmpkbzhrLW9FRm8wUEZMOXl0Z3JxQUtDWWlVdW4taDRmdC1XZ3djME9paFhqX2NVY2ZOaTAta25OS0NIekI5U2xMMVo4N0pZUzJITTBGUGdSSXNPc24xWWVFd0czSk9fdGpBYWxkX2Q2a0IwQVRLSmNPa214MzVaVlVmdWVRbmR4N1Q3d0pwWlhJcTJjakw5dTd0RzM5bXQ0OUlEOEJta1FfbjE3ZmsxeE9zM2g1R3FyNUU2QWNwWDc0cHNfUVB4Z9IBpAJBVV95cUxNXzVKVUYtdURPWFZpQ1lJNENwSEVreFdkUTdHRU5rUnNfczRyX3gzU080c01yRHExWHRvbktWc3NjQnhjTjY3Uk43aXB6am1VNHZYTXFwNEJSUnNwM2VCU3JVaHNUOElCdTdNcENySGRucmdHYU8xOUhwZ2xhdjF3R2N5U05Ha1BPdHhQU2pBb3l2OWF1T1dHOUJfTXpkMFZaTk0tcDZmZUZjU2oycDVXY2dad3hIeHdtVWZiXzJHUnFpUnJKN3FLSjFnc3FybkVpOUg2T0c2TmZxQ3J5RUdoTGlxLXpUMUEyazZhVWVXdVJXNDNETlFCQzFVY1pUeUZMY0JLVDBKMURjYW9BMmYzZkQyTEsyTnc1YVBqQ0lOZ1hON3NP?oc=5",
+    "source": "El Cronista",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "Satellite Miner: minerales desde el espacio con US$500.000",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT0pMR0lhQ1Q0Q2Q2aGZBVmtKQjJsSjhxZk9fZXItZXFXN1F0QndwTG9MMTQzNGFyTXN6UVhBT3hvSUFWWDFSMmFleldjcE9rSlMtdERlbUN5dHJ0Ym5hcXNZanluWkdNcnNNZDdWbU1YOS1PbGszSEFRVE03bl9EeUgxdlFtWVBQeGlleTJDcjc?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-14"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.cronista.com/infotechnology/entreprenerds/vendieron-sus-propiedades-invirtieron-mas-de-us-500000-y-crearon-una-startup-argentina-que-busca-minerales-desde-el-espacio/",
+   "https://laopinionaustral.com.ar/argentina/chubut-en-la-mira-nueva-tecnologia-busca-minerales-clave-desde-el-espacio-648967.html",
+   "https://ecosistemastartup.com/satellite-miner-minerales-desde-el-espacio-con-us500-000/",
+   "https://cholilaonline.ar/2026/04/minerales-satelitales-chubut.html",
+   "https://newsagentdata.com/news/a/1380454658-vendieron-sus-propiedades-invirtieron-m-s-de-us-500-000-y",
+   "https://www.reporteminero.cl/noticia/noticias/2026/11/satellite-miner-monitorea-salar-hombre-muerto-nasa-litio"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
   "en_portafolio": false
  },
  {
@@ -5220,6 +5427,12 @@
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONnY3R1hQb0xFaVdMZU1Xb3Y2OW45aFdmX25WLVpBVDhSVm4yVVY1WHVud3IxOTJMbE41S28xLWd3YjZjbm1fLXlYZ2tCMFlfSW9ibW1MMXdIV2xTOVlpOE1wVXdwZ2Nzc0cxbi1lSGxscy1DQ0JFeU5DRlEyVU5FYnhYUlN1dU1sQVE?oc=5",
     "source": "El Ecosistema Startup",
     "date": "2026-12-06"
+   },
+   {
+    "title": "Vesicly: la argentina que crea un parche que regenera piel",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQekxIaVRsRkZXdVI2ekhMajB2QWlfUUtDdF9OVkdSeU5lejIzenJOUnM2REZhS3VuNDZtTVA3aDBuSHlma25BaTA5UzNBN2c3ZngzaUJia2xEX0xGTGRNM29TX1JibDhGSGNGVUFxd241OVJXWHZYdkh5R2tYZWpUSGFzLU1XeGFIRVpibUpaZ21wQQ?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-14"
    }
   ],
   "fuentes_investigacion": [
@@ -5231,7 +5444,7 @@
    "https://www.canal26.com/bienestar-y-salud/2026/11/09/tiene-33-anos-es-argentina-y-creo-una-curita-futurista-que-busca-regenerar-la-piel-la-conmovedora-historia-familiar-detras-de-su-invento/"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-15",
   "en_portafolio": false
  },
  {
@@ -5305,6 +5518,60 @@
   ],
   "first_seen": "2026-11-23",
   "last_seen": "2026-12-01",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Oddness",
+  "website": "",
+  "pais": "Chile",
+  "ciudad": "",
+  "sector": "IA / SaaS B2B",
+  "descripcion": "Startup chilena que usa inteligencia artificial para auditar pallets en la cadena logística.",
+  "modelo_comparable": "",
+  "fundadores": [],
+  "etapa": "desconocida",
+  "estado_ronda": "cerro_recientemente",
+  "ultima_ronda": "US$1.8M, reportado por Dealroom el 2026-12-10; inversionistas sin info",
+  "traccion": "Sin evidencia de clientes ni ingresos; solo consta la ronda de US$1.8M.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 5,
+   "sector": 13,
+   "modelo": 2,
+   "traccion": 3,
+   "etapa_timing": 10
+  },
+  "tesis_match": "IA aplicada a logística y cadena de suministro, cercana a los patrones del portafolio (Rintin, PuntoPost, Dapta). La ronda cerrada de US$1.8M sugiere una etapa pre-seed/seed temprana.",
+  "riesgos": "No hay información de fundadores ni de tracción, y la ronda ya se cerró, por lo que el timing es incierto.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola, soy del equipo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Vimos la noticia de su ronda de US$1.8M y nos interesa lo que están construyendo con IA para auditar pallets. Nos gustaría conocer al equipo, su tracción con clientes y sus planes para la siguiente etapa. ¿Tendrían 20 minutos para conversar?",
+  "confianza": "baja",
+  "score": 33,
+  "fit": 23,
+  "key": "oddness",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Chile's Oddness raises $1.8M to audit pallets with AI",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYTdSVloyRG1LSHFzWExpa1FLX2tVVnNBS0JsVjZZMkdnZWhLc3Z5UF9hUHJvcUE2ellqYzZyeDJDUW5Fa3dNZGxsUWxlcmJwb1Nza0h3M24taHlJUnloR0NCXzBIWjN4MlJpcFhxOVBUcDdXODBZQnh1M190VTJPVmdyX0Y4SkVYZVhVb082MA?oc=5",
+    "source": "Dealroom",
+    "date": "2026-12-10"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.linkedin.com/in/vicentevinuela",
+   "https://startuplinks.substack.com/p/lanzamos-la-nueva-plataforma-de-startuplinks",
+   "https://dealroom.co/news/180983-chile-s-oddness-raises-1-8m-to-audit-pallets-with-ai/",
+   "https://app.dealroom.co/news/feed/chilean-startup-oddness-raises-1-8m-pre-series-a-led-by-kamay-ventures-for-logistics-robotics",
+   "https://www.df.cl/df-lab/innovacion-y-startups/startup-oddness-llevara-sus-robots-de-logistica-a-europa-tras-levantar",
+   "https://entorno.vc/mexico-concentra-las-mayores-mega-rondas-de-venture-capital-en-america-latina-durante-el-primer-semestre-de-2026/"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
   "en_portafolio": false
  },
  {
@@ -5907,6 +6174,69 @@
   ],
   "first_seen": "2026-10-23",
   "last_seen": "2026-10-23",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Magic Wonders",
+  "website": "",
+  "pais": "Uruguay",
+  "ciudad": "Montevideo",
+  "sector": "Consumo / Marketplace",
+  "descripcion": "Wand One: varita con IA de US$199 que traduce gestos en hechizos y permite crear juegos por comandos de voz; plataforma 'phygital'.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Martín Pérez",
+    "antecedentes": "Cofundador y director de Wonder Works, empresa matriz de Magic Wonders."
+   },
+   {
+    "nombre": "Federico Pérez",
+    "antecedentes": "Cofundador; con su hermano vendió Cualit a The Sandbox en 2022 (monto no divulgado)."
+   }
+  ],
+  "etapa": "pre-seed",
+  "estado_ronda": "cerro_recientemente",
+  "ultima_ronda": "~US$450K en capas (ángeles y Meta, premio de US$25K en dic. 2025; Kickstarter US$32K); fecha de cierre no confirmada; inversionistas no identificados",
+  "traccion": "Preventa de 80-100 compradores, Kickstarter de US$32K con 49 apoyos; sin ingresos ni crecimiento reportados. Respaldo de ANII y NVIDIA Inception.",
+  "filtros": {
+   "geografia": false,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 17,
+   "sector": 8,
+   "modelo": 2,
+   "traccion": 5,
+   "etapa_timing": 12
+  },
+  "tesis_match": "Equipo con un exit previo (Cualit a The Sandbox) y componente de IA, pero es hardware de consumo, lejos de los patrones del portafolio (fintech pyme, infraestructura de comercio, SaaS).",
+  "riesgos": "El mercado objetivo es EE.UU. y Canadá (2027) con fabricación en China, no LATAM hispanohablante; hardware de consumo con tracción muy temprana.",
+  "accion": "descartar",
+  "mensaje_contacto": "Hola Martín y Federico, felicitaciones por la ronda y por el avance de Wand One. Somos Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Hoy nos enfocamos en fintech, infraestructura de comercio e IA B2B, por lo que no vemos un encaje directo, pero nos gustaría seguir su evolución. ¡Mucho éxito con el lanzamiento!",
+  "confianza": "media",
+  "score": 30,
+  "fit": 20,
+  "key": "magicwonders",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Magic Wonders: varita con IA uruguaya suma US$450.000",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQV2xJNThtZVNsSzI1d1h2eUZzR2ExanZ2ald5bjRWOWtTSldqdE9WNTBiMTIyM0pSNUNwM3pZakFhVjB2Q1l2V1V5M2MwRWtkSUtKc2YwWFhETW1YaXpidWZPY0g2LVN5R0l3bGVvTmRNSXI5eVNZLThYY2pwYVFUUFNHLUtsNEhxRWc?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-14"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.elobservador.com.uy/ciencia-y-tecnologia/la-varita-magica-ia-dos-uruguayos-ya-suma-us-450000-inversion-y-apunta-las-tiendas-estados-unidos-n6066964",
+   "https://www.forbesuruguay.com/innovacion/vieron-idea-parque-diversiones-crearon-una-varita-inteligente-ia-emprendedores-uruguayos-detras-magic-wonders-n87796",
+   "https://ecosistemastartup.com/magic-wonders-varita-con-ia-uruguaya-suma-us450-000/",
+   "https://app.dealroom.co/news/note/uruguay-s-magic-wonders-raises-450k-to-turn-its-smart-wand-into-a-console",
+   "https://radiovivafm.uy/magic-wonders-varita-magica-fernandina/",
+   "https://radiovivafm.uy/wonder-works/"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
   "en_portafolio": false
  },
  {
@@ -6534,6 +6864,85 @@
   "en_portafolio": false
  },
  {
+  "nombre": "Rappi",
+  "website": "https://rappi.com",
+  "pais": "Colombia",
+  "ciudad": "Bogotá",
+  "sector": "Consumo / Marketplace",
+  "descripcion": "Superapp de entregas y servicios on-demand (comida, supermercado, farmacia y servicios financieros) que opera en nueve países de Latinoamérica.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Simón Borrero",
+    "antecedentes": "Cofundador y CEO; fundó Imaginamos y Grability; Y Combinator W2016."
+   },
+   {
+    "nombre": "Sebastián Mejía",
+    "antecedentes": "Cofundador y presidente; dejó la compañía tras casi 10 años."
+   },
+   {
+    "nombre": "Felipe Villamarín",
+    "antecedentes": "Cofundador; experiencia previa y exits no encontrados."
+   }
+  ],
+  "etapa": "series-a-o-mas",
+  "estado_ronda": "sin_info",
+  "ultima_ronda": "Serie G, más de US$500M, valuación US$5.200M, 2021, liderada por T. Rowe Price; antes Serie E US$300M (sep 2020)",
+  "traccion": "Más de 35M de usuarios activos, ~28M de órdenes al mes, nueve países, EBITDA consolidado positivo según la investigación.",
+  "filtros": {
+   "geografia": true,
+   "etapa": false,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 22,
+   "sector": 8,
+   "modelo": 2,
+   "traccion": 20,
+   "etapa_timing": 0
+  },
+  "tesis_match": "Equipo y tracción sobresalientes y es referente del ecosistema, pero es una empresa en etapa tardía, muy lejos del perfil pre-seed/seed de Latin Leap. Solo sirve como referencia o fuente de talento (alumni Rappi).",
+  "riesgos": "Está en etapa Serie G o posterior y en proceso de posible venta, por lo que incumple el filtro duro de etapa.",
+  "accion": "descartar",
+  "mensaje_contacto": "Hola Simón, te escribimos de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en Latinoamérica. Admiramos lo que han construido en Rappi. Rappi está fuera de nuestra etapa de inversión, pero nos interesa conocer a exalumnos de Rappi que estén fundando algo nuevo. Si tienes a alguien en mente, nos encantaría conversar.",
+  "confianza": "alta",
+  "score": 30,
+  "fit": 20,
+  "key": "rappi",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Rappi, a la venta: Morgan Stanley busca comprador",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTEVYNmkyNGczbG5fdUtiQjl5RzZMakJhVDVFTmxGMUduWTVYdGxaRU1zSGhyZFEzbDlhc1BuNXlZeV9lc0tUVDZTbnVBbUZLMDgzaTNPaGtlTkVsX2UwRDBETXE1THZZeEtCZ3hvWG5OaThkY3JSRlYtRnZUNUZlalJ5MEc?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "Rappi no está en venta: Borrero niega oferta por Turbo",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjl0ZjZzT25JbDYxcVQ4a25vSjZhUXB3SG1WeHp1d1YzcWRPRTlGUGhqcmZucGNRR3pFam9lbkl2NUJpZldQTzA5a1FKTm9pMGFfSGFqQnEwXzU0OHFKdHRvc0h3bTRRMTJjaVZvbHhOR0ZHalJKRWd3YjBPcWdOdHRvbHk1VUpWVU5kQQ?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "Rappi contrata a Morgan Stanley para vender su delivery",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZGRjb0NwMHNDZ084aEUwYU9RUmFmZ0lhWjhjdkZRLVdaNlc1Z2hXcERiT1R0aXNqWWF6UW93N1ZlNkQ1WHViVVRrOUVWbTNEaThMT1hXbzNuMDBEZlBzQkxOM2Z5R3BzcUdDUG9maEI1ZjNlWWpRRkZjMGJ4VGVUOW1MbzdTNnVUNVBXNmxKVQ?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-14"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://about.rappi.com/br/quem-somos",
+   "https://en.wikipedia.org/wiki/Rappi",
+   "https://tracxn.com/d/companies/rappi/__tWn9mHhdWuzLjWojKaUiQtjaZwEBUSHqbDpwfVw42Dw#founders-and-board-of-directors",
+   "https://miplaza.co/blog/2026/02/05/quien-es-simon-borrero-el-fundador-de-rappi/",
+   "https://andresospina.co/lideres-tech/simon-borrero/",
+   "https://histografias.com/historia_rappi_infografia.html"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "en_portafolio": false
+ },
+ {
   "nombre": "SEMQ",
   "website": "thesemqgroup.ai",
   "pais": "Argentina",
@@ -6929,6 +7338,65 @@
   ],
   "first_seen": "2026-12-01",
   "last_seen": "2026-12-01",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Diana",
+  "website": "https://getdiana.com/",
+  "pais": "Estados Unidos",
+  "ciudad": "San Francisco",
+  "sector": "IA / SaaS B2B",
+  "descripcion": "Plataforma de asistente de IA seguro para empresas, integrado en Slack, que funciona como un empleado digital para cada trabajador.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Upeka Bee",
+    "antecedentes": "Fundadora de Diana (2023). Sin antecedentes operativos verificados en la evidencia disponible."
+   }
+  ],
+  "etapa": "desconocida",
+  "estado_ronda": "sin_info",
+  "ultima_ronda": "sin info",
+  "traccion": "Sin evidencia de ingresos ni clientes. Solo consta el paso por Y Combinator W24 y un equipo de 7 personas.",
+  "filtros": {
+   "geografia": false,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 6,
+   "sector": 12,
+   "modelo": 1,
+   "traccion": 2,
+   "etapa_timing": 6
+  },
+  "tesis_match": "El sector de IA aplicada y SaaS B2B encaja con la ambición del fondo en IA. Sin embargo, la empresa parece estar basada en San Francisco y no hay evidencia de foco principal en LATAM hispanohablante.",
+  "riesgos": "Las fuentes se contradicen en la ubicación (CDMX frente a San Francisco, con sede en Diana Intelligence Corp.); lo más probable es una empresa de EE.UU. sin operación principal en LATAM, lo que incumple el filtro geográfico.",
+  "accion": "descartar",
+  "mensaje_contacto": "Hola Upeka, soy del equipo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Vimos Diana en el batch W24 de YC y nos interesa su asistente de IA dentro de Slack. ¿Tienen clientes u operación significativa en México o LATAM hispanohablante? Si es así, con gusto conversamos 20 minutos.",
+  "confianza": "baja",
+  "score": 27,
+  "fit": 20,
+  "key": "diana",
+  "origen": "Y Combinator Winter 2024",
+  "menciones": [
+   {
+    "title": "Diana — perfil en Y Combinator (Winter 2024)",
+    "url": "https://www.ycombinator.com/companies/diana",
+    "source": "Y Combinator",
+    "date": ""
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.ycombinator.com/companies/diana",
+   "https://www.ycombinator.com/launches/PwZ-diana-give-your-employee-an-employee",
+   "https://www.manilatimes.net/2026/04/15/tmt-newswire/globenewswire/diana-intelligence-corp-launches-diana-the-first-business-ready-openclaw-ai-agent-with-a-boss/2320331",
+   "https://finance.yahoo.com/sectors/technology/articles/diana-intelligence-corp-launches-diana-160000443.html",
+   "https://launchmeloud.com/companies/diana",
+   "https://prori.ai/products/diana--3b9fca28-e373-4e5a-ba76-3375b9df8028"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
   "en_portafolio": false
  },
  {

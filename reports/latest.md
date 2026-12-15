@@ -1,40 +1,40 @@
-# Dealflow Latin Leap — 2026-12-08
+# Dealflow Latin Leap — 2026-12-15
 
-Esta corrida: **2 deals calificados nuevos** (fit ≥ 38/80), **1 de prioridad** (fit ≥ 45/80). Se investigaron 10 startups de 121 artículos.
+Esta corrida: **2 deals calificados nuevos** (fit ≥ 38/80), **2 de prioridad** (fit ≥ 45/80). Se investigaron 7 startups de 88 artículos.
 
-Últimos 30 días: **13 deals calificados** = **+21.7%** sobre el baseline de 60/mes (meta: +10%). Calificado = en tesis, nuevo para el fondo y al menos tan afín como su inversión menos afín.
+Últimos 30 días: **12 deals calificados** = **+20.0%** sobre el baseline de 60/mes (meta: +10%). Calificado = en tesis, nuevo para el fondo y al menos tan afín como su inversión menos afín.
 
 Dashboard completo: https://rodrigomaza.github.io/latin-leap-scout/
 
 ## Prioridad
 
-### Roma AI — fit 46/80 · Seguimiento
-Plataforma para que empresas creen, operen y gobiernen agentes de IA conectados a calendarios, pagos y catálogos, con cobro por volumen de conversaciones.
+### Cedalio — fit 57/80 · Seguimiento
+Agentes de IA que automatizan cuentas por pagar y finanzas de empresas medianas y grandes: extraen facturas, validan y cargan datos en el ERP.
 
-- **Por qué encaja:** Es IA aplicada / SaaS B2B en LATAM, el sector donde Latin Leap quiere liderar, y la lidera un CEO con experiencia operativa en retail. Ya cerró su seed, así que encaja como seguimiento o follow-on, no como nuevo cheque inicial.
-- **Fundadores:** Richard Barbera (CEO y cofundador; años construyendo asistentes conversacionales para retailers como Cencosud; concibió la empresa en febrero de 2025.), Javier Hernández (Cofundador; rol y experiencia previa no encontrados.), Benjamín De Oto (Cofundador; rol y experiencia previa no encontrados.)
-- **Ronda:** Seed de US$1,2M, agosto 2026, liderada por Invexor Venture Partners, con el ángel Ramón Heredia · **Tracción:** Más de 50 empresas y más de 500.000 mensajes al mes; clientes regulados en banca, seguros, salud y retail, sobre todo en Chile. ARR no informado.
-- **Riesgo:** El seed de US$1,2M ya está cerrado y lo lideró Invexor, así que hay poco espacio para entrar; además faltan ARR, perfil de los otros cofundadores y diferenciación frente a otras plataformas de agentes.
-- **Fuente:** [Roma AI: startup chilena de agentes IA suma a Invexor](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUXBBcnl4aFEtejZJcXE2NjBiWkM0N1QtM2tyZTJNSVh0Z3RneU13akpPRFhXY0hCbExPajZORjU3QzA2UnFSRFdXTlJlb0dSOVBtSllFMlplSkxXbGk0ZWViSlpFcUw1bHJKbXdxTDhTTDJvc1BhOGEweFpmS3dKWGcwMDk2dXlCbGxV?oc=5)
+- **Por qué encaja:** Fundadores con exit previo y experiencia técnica y operativa, en IA aplicada B2B con clientes enterprise reales, que encaja con la ambición de liderar en IA. Pivotó desde blockchain y ya tiene tracción con clientes grandes.
+- **Fundadores:** Luciana Reznik (CEO. Cofundó Wolox y la vendió a Accenture en 2021 (monto no divulgado).), Nico Magni (Cofundador; desarrolló Wolox junto a Reznik. Rol específico no encontrado.), Guido Marucci Blas (Cofundador; desarrolló Wolox junto a Reznik. Rol específico no encontrado.)
+- **Ronda:** Reportada: US$500K seed el 1 oct 2023 (Caplight, no verificado); pasó por Y Combinator; inversor confirmado Guillermo Rauch (Vercel). Otros inversores sin confirmar. · **Tracción:** Más de 10 grandes clientes en la región (Banco Galicia, Ambev, La Segunda Seguros); primeros clientes en Chile y un proyecto gubernamental en Centroamérica. Ingresos no divulgados.
+- **Riesgo:** No hay señal de que estén levantando, y el dato de la ronda es contradictorio; pueden estar más cerca de una Serie A que de un seed, sin ingresos verificados ni modelo de cobro claro.
+- **Fuente:** [Cedalio, la startup argentina que usa IA para automatizar finanzas de grandes empresas](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRDU5Sy10NVNEeHBNX3JNU055OE9SckxYMWxsYWVuR1pzamt6anMzaWlrSHdnczVnakwzS1djUlo1bFNidm56cERSMEZmZnMtOVhuUW01LXRqNF9GT1FDTG0wdWd2WGo4ZFVpX045Z1l5MVV6UDQwRFRwNFVMNDFaZ2R6bWtZQm9FM3BGVk9BVW5WYjhKbW1hRlhmUFRVRDN1TWh5SFRNNXFyVERkUDFSYkRRU1hNVHBKYTJZcmdlVUbSAcYBQVVfeXFMTjFlVmRaSXZyalo4NFE2OHBvSTZtTFY0WU9hSm1tMUJmc1dydE5KZHRxeW5YcTJyQ0dzMTVPUnVBMXhfQl9Cd21MenFfUHl2OTFhdG9aWkUyWUc5Zm5jeExHWDdpZk1zdFcxaE9mS05mT1NHYUFUX0pjclRMRUtBR3BjQjlDUzJqMGFjOS1XS1ZxVjJXeVVRSHpFRWR1Nm9MR0FKbGg2NU1xY0Q3UmxvSFkwY09mRmlIdW82a0kwUVE0aWkzOHRB?oc=5)
 
-## Calificados
+### Quipu — fit 48/80 · Seguimiento
+Fintech de impacto que construye el buró de crédito de la economía informal con scoring de IA y datos alternativos para dar crédito a microempresarios sin historial.
 
-| Fit | Startup | País | Sector | Acción |
-|---:|---|---|---|---|
-| 41 | Narpi | Uruguay | Fintech | Seguimiento |
+- **Por qué encaja:** Fintech para segmentos desatendidos (microempresarios informales) con IA aplicada, muy cerca de Morado y Cubo en el portafolio. Tiene equipo completo con CTO y tracción real en Colombia.
+- **Fundadores:** Mercedes Bidart (CEO; tesis de maestría en el MIT. Otra experiencia operativa o exits: no encontrado.), Viviana Siless (CTO y cofundadora. Trayectoria previa no encontrada.), Juan Cristóbal Constain (Cofundador. Experiencia previa no encontrada.), Eduardo Carrasquilla (Cofundador. Experiencia previa no encontrada.)
+- **Ronda:** Pre-Serie A de US$1,1M en equity liderada por Impacta VC (US$300K), con Decelera, Vertical Partners, Corteza Capital y Comfama (mar 2026); Compensar se suma en dic 2026. Total levantado ~US$4,6M. · **Tracción:** Cifras inconsistentes: scoring a más de 300.000 usuarios y más de US$7M prestados (2026); Sinergia reporta más de US$10M en más de 40.000 negocios. Alianzas con Nequi, Claro y Bancóldex. Ingresos sin dato.
+- **Riesgo:** Está más avanzada que un seed típico (pre-Serie A, ~US$4,6M levantados, ronda recién cerrada y próxima ronda en 2027), y no hay claridad sobre ingresos, unit economics, calidad de cartera ni cifras de tracción consistentes.
+- **Fuente:** [Fintech Quipu suma a Compensar como inversionista para ampliar el acceso al crédito en Colombia](https://news.google.com/rss/articles/CBMizAFBVV95cUxOeWtVdUtXYVdhU0syME15LUNyZnFkNHIxS1dSRjJxMkFTYngzU2V3TUZrb19KZ0E5SU9TcVdKLVhXd0xjQmFfSkwyVk9ORTJ0X3o4NTFxUEduZnJvbHF2Wnh3NC1RY3ZEZVRqSkdHY2hscERLNzRVLUR0dElEbzFKMUZqaHBBSDF0SEc2Qll5MjRWcHF4NHVwOC1zMU1KTlRJY1hXeUlLWXdTUk9tT1R6cXRLdnJwemFkbzdMMHV1akVpcWVxOFBaLWRpcGE?oc=5)
 
 ## En tesis, bajo el piso
 
-- Agentlyx AI (Argentina, fit 35): Equipo con poca trayectoria operativa verificable (CEO sin antecedentes encontrados), tracción sin cifras y posible confusión entre IA médica y recepción dental, además de homónimos.
-- C1DO1 (Chile, fit 35): Ronda de US$2,5M recién cerrada con lead institucional, el equipo fundador tiene perfil clínico/académico sin scale-up de la región ni exits, y la tracción no está cuantificada en ingresos.
-- Conduce (Venezuela, fit 35): Exposición total a Venezuela (riesgo macro, regulatorio y cambiario), con equipo sin antecedentes verificados y sin datos de ingresos ni de unit economics.
-- Batera (Chile, fit 34): Sin ingresos ni clientes pagos, con licencia regulatoria pendiente y un negocio intensivo en capital (baterías sin costo inicial) lejos del núcleo de la tesis.
-- VeciGo (Argentina, fit 30): Fundador único sin trayectoria verificada, ronda de solo US$100K con ángeles (por debajo del cheque del fondo) y monetización de una red social barrial sin ingresos probados.
-- Landi (Argentina, fit 27): Equipo universitario sin experiencia operativa verificada, sin tracción comercial real (solo 20 vendedores) y marketplace de nicho con difícil problema de huevo y gallina y bajo ticket.
+- Satellite Miner (Argentina, fit 31): Equipo sin experiencia operativa o técnica verificada y sector de exploración minera con ciclos de venta largos, sin encaje claro con el portafolio.
+- Oddness (Chile, fit 23): No hay información de fundadores ni de tracción, y la ronda ya se cerró, por lo que el timing es incierto.
 
 ## Descartadas
 
-- Ualá (Argentina): Etapa incompatible: ronda de US$195M a valuación de US$3.200M tras Serie E; no hay posibilidad de entrada.
-- Vesicly (Argentina): Biotech preclínica con ciclos largos de I+D, regulación y capital intensivo, con un equipo solo científico y sin tracción comercial, no es una apuesta con cheques de US$250-500K.
+- Magic Wonders (Uruguay): El mercado objetivo es EE.UU. y Canadá (2027) con fabricación en China, no LATAM hispanohablante; hardware de consumo con tracción muy temprana.
+- Rappi (Colombia): Está en etapa Serie G o posterior y en proceso de posible venta, por lo que incumple el filtro duro de etapa.
+- Diana (Estados Unidos): Las fuentes se contradicen en la ubicación (CDMX frente a San Francisco, con sede en Diana Intelligence Corp.); lo más probable es una empresa de EE.UU. sin operación principal en LATAM, lo que incumple el filtro geográfico.
 
-_Costo estimado de esta corrida: US$0.95_
+_Costo estimado de esta corrida: US$0.69_
