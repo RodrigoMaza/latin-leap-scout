@@ -1535,6 +1535,79 @@
   "en_portafolio": false
  },
  {
+  "nombre": "Fonder",
+  "website": "",
+  "pais": "Argentina",
+  "ciudad": "",
+  "sector": "IA / SaaS B2B",
+  "descripcion": "Plataforma de tesorería con agentes de IA para PyMEs: conecta bancos, contabilidad, ARCA y Mercado Pago para ordenar la caja, proyectar flujo de fondos y anticipar descalces.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Lucas Valeggiani",
+    "antecedentes": "CEO, contador público; su familia tuvo un negocio de electrodomésticos que quebró en 2017 (vivencia directa del problema de caja)."
+   },
+   {
+    "nombre": "Federico Lenci",
+    "antecedentes": "Sin información de experiencia previa."
+   },
+   {
+    "nombre": "Alejo Lovallo",
+    "antecedentes": "Sin información de experiencia previa."
+   }
+  ],
+  "etapa": "pre-seed",
+  "estado_ronda": "cerro_recientemente",
+  "ultima_ronda": "Pre-seed US$500K (dic 2026) con Plug and Play, Natan VC, Latitud Ventures y ángeles de OpenAI, Google, Meta, Mercado Libre, Kavak; fuentes en conflicto sobre el cierre total.",
+  "traccion": "Lanzamiento comercial en octubre de 2025; ingresos crecen 41% mensual promedio (dato de la empresa); proyecta más de US$250K de facturación en 2026. Número de clientes no disponible.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 14,
+   "sector": 17,
+   "modelo": 2,
+   "traccion": 10,
+   "etapa_timing": 11
+  },
+  "tesis_match": "IA aplicada a SaaS B2B para PyMEs, alineada con la ambición en IA y con el foco fintech/infraestructura para pymes del portafolio. Tracción temprana con crecimiento mensual alto y pre-seed recién cerrado, candidata a seed.",
+  "riesgos": "Equipo con poca trayectoria verificable (solo se conoce el perfil del CEO), tracción sin número de clientes ni base absoluta de ingresos, y la ronda ya está cerrada o casi, con inversionistas de peso.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Lucas, soy del equipo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Nos interesa Fonder: vimos la ronda pre-seed y el crecimiento desde el lanzamiento comercial. Nos encantaría conocer cómo ven la expansión a México y Colombia y cuándo planean su próxima ronda. ¿Tendrían 30 minutos para una llamada?",
+  "confianza": "media",
+  "score": 54,
+  "fit": 43,
+  "key": "fonder",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Fonder levanta US$500K para tesorería con IA en Argentina",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjB3LVlHaVRNRlM5eVpubmIwNHRyMTBhSDFFMUdSc1lYV2ZIamxHVlpSNmNLVjlkbGc3c3RqV0JnakRhNXFZS0xlRnA1U0gtME9KbHJSRWpyWWxZd09FVTlyaTJGWE9OMlE5ZERpM3Q5Tml2Skw4NlJMZGRtdFdHbERrdWhYTml6dEUtWWp4ZVc?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Fonder, tesorero con IA, levanta US$500.000 pre-seed",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZWNCNDVNVDVaajZyOVdHUWtPRExvWXFxQlRITmI1SlR0S0hOZENvWUNwMEdUcUliQjJfYU91d0laSjlkc3hKbC1GRVQ4N09LWWE5SDBiWlVvQ3dNc0F2QzFkSlAxbzZmTWFCeWVYTFVzS1BKUmd2Ym5qb2tOelF1dVRGeE5nZ3c?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-17"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.latamfintech.co/articles/nace-fonder-una-fintech-argentina-que-utiliza-ia-para-automatizar-la-gestion-de-tesoreria-de-las-pymes",
+   "https://www.latamfintech.co/articles/fintech-argentina-fonder-capta-us-500-000-para-impulsar-sus-agentes-de-ia-que-automatizan-la-tesoreria-de-empresas",
+   "https://ecosistemastartup.com/fonder-tesorero-con-ia-levanta-us500-000-pre-seed/",
+   "https://ecosistemastartup.com/fonder-levanta-us500k-para-tesoreria-con-ia-en-argentina/",
+   "https://ecosistemastartup.com/fonder-levanta-us500k-para-vigilar-la-caja-con-ia/",
+   "https://www.startupjournal.io/article/una-startup-argentina-de-tesoreria-con-ia-abre-una-ronda-de-500-000-usd-c62029"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "en_portafolio": false
+ },
+ {
   "nombre": "Nebula Medical",
   "website": "nebula.med",
   "pais": "Colombia",
@@ -2133,6 +2206,69 @@
   ],
   "first_seen": "2026-11-23",
   "last_seen": "2026-11-23",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Pushd",
+  "website": "https://pushd.xyz",
+  "pais": "Chile",
+  "ciudad": "Desconocida",
+  "sector": "Consumo / Marketplace",
+  "descripcion": "App gratuita que paga a usuarios (hasta 80% del valor) por recibir notificaciones push de marcas afines a sus intereses declarados; las marcas pagan por campaña.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Juan Muzard",
+    "antecedentes": "CEO, ingeniero civil industrial UC; casi 13 años en Red Bull, nueve en la sede global de Austria."
+   },
+   {
+    "nombre": "Clemente Muzard",
+    "antecedentes": "Publicista UC; marketing en Red Bull Austria y luego ventas en Chile con récords comerciales."
+   }
+  ],
+  "etapa": "pre-seed",
+  "estado_ronda": "levantando",
+  "ultima_ronda": "sin info; prepara su primera ronda, monto e inversionistas no públicos",
+  "traccion": "Más de 70.000 descargas (no usuarios activos), más de $30M CLP pagados a usuarios desde feb-2026 y CTR superior al 30%, todo según la empresa. Sin ingresos ni clientes nombrados.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 12,
+   "sector": 8,
+   "modelo": 3,
+   "traccion": 11,
+   "etapa_timing": 18
+  },
+  "tesis_match": "Está en pre-seed, prepara su primera ronda y tiene un canal digital de consumo con tracción temprana. Los fundadores tienen experiencia en marketing de marca global, pero el encaje con el portafolio (fintech pyme, infraestructura de comercio, IA/SaaS) es limitado.",
+  "riesgos": "Las cifras no son consistentes (descargas vs. usuarios activos, y la ficha de Google Play dice que las campañas empiezan a los 20.000 usuarios activos pese a la facturación reportada desde febrero), no hay ingresos ni clientes verificables y falta perfil técnico en el equipo.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Juan, soy del equipo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Vimos que Pushd ya supera las 70.000 descargas y que preparan su primera ronda. Nos gustaría conocer mejor sus métricas de usuarios activos, ingresos por campaña y marcas pagadoras, así como su plan para México. ¿Tienes 20 minutos esta semana o la próxima para conversar?",
+  "confianza": "media",
+  "score": 52,
+  "fit": 34,
+  "key": "pushd",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Pushd: app chilena que paga por publicidad ya tiene 70.000",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXlwWV95enFCb0lJNGNNd3dFZkRRTHl5VjNhelFBWS1LMkxaZ3IzYWJfTWlBMTJrMy1nQXNJVThsRmVrRElleFZWbnd3ZnBudTUzS2NKRUp0QlVkVmJLcUJjcXplV0hLNjlwMVNMOEJLQnVIUFhYb3ZDM3YwZkx5aVhFRHFINGpaUkNfSkc5OWtXdw?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-21"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.latercera.com/publirreportajes/noticia/pushd-la-app-chilena-que-paga-por-recibir-publicidad-supera-las-70000-descargas-y-reparte-30-millones-en-menos-de-un-ano/",
+   "https://ecosistemastartup.com/pushd-app-chilena-que-paga-por-publicidad-ya-tiene-70-000/",
+   "https://ecosistemastartup.com/pushd-startup-chilena-que-paga-por-ver-publicidad-digital/",
+   "https://portalinnova.cl/pushd-la-nueva-aplicacion-que-con-resultados-30x-superiores-a-redes-sociales-revoluciona-el-mundo-de-la-publicidad/",
+   "https://chocale.cl/2023/10/pushd-app-para-ganar-dinero-por-recibir-publicidad/",
+   "https://g5noticias.cl/2024/01/02/pushd-la-nueva-aplicacion-que-con-resultados-30x-superiores-a-redes-sociales-revoluciona-el-mundo-de-la-publicidad/"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
   "en_portafolio": false
  },
  {
@@ -3732,6 +3868,79 @@
   "en_portafolio": false
  },
  {
+  "nombre": "Conecto Energía",
+  "website": "https://conectoenergia.com",
+  "pais": "Argentina",
+  "ciudad": "",
+  "sector": "B2B Commerce / Supply",
+  "descripcion": "Marketplace digital que conecta grandes consumidores industriales y comerciales de energía con productores de gas, generadores eléctricos y comercializadores.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Tomás Donovan",
+    "antecedentes": "Abogado y MBA, amplia experiencia en E&P de petróleo y gas en Argentina y LatAm; partner de EOS Energía desde 2017."
+   },
+   {
+    "nombre": "Mauro G. Soares",
+    "antecedentes": "Aparece en la constitución de la sociedad (2019) como administrador suplente; sin más antecedentes encontrados."
+   },
+   {
+    "nombre": "Pedro Kocourek",
+    "antecedentes": "Se presenta como socio fundador; sin exits ni experiencia previa verificada."
+   }
+  ],
+  "etapa": "desconocida",
+  "estado_ronda": "cerro_recientemente",
+  "ultima_ronda": "Monto n/d, diciembre 2026, A3 Mercados vía Primary X (CVC); otros inversionistas sin info",
+  "traccion": "Fundada en 2019; US$175M en operaciones acumuladas y más de 110 empresas compradoras y vendedoras (una sola fuente). Ingresos y crecimiento sin info.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 12,
+   "sector": 10,
+   "modelo": 2,
+   "traccion": 12,
+   "etapa_timing": 8
+  },
+  "tesis_match": "Marketplace B2B de infraestructura de comercio con volumen transaccional real y una expansión planeada hacia garantías y financiamiento, lo que se acerca al patrón fintech/supply del portafolio. Tiene un inversionista estratégico fuerte, pero el sector energético queda lejos del núcleo de Latin Leap.",
+  "riesgos": "Ronda ya cerrada con un estratégico que exige exclusividad en marketplaces energéticos; etapa y monto desconocidos, equipo sin trayectoria en scale-ups tech y tracción de una sola fuente.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Tomás, soy del equipo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LatAm. Vimos la alianza de Conecto Energía con A3 Mercados y nos llamó la atención el marketplace de energía y su plan de sumar garantías y financiamiento. Nos gustaría conocer mejor la tracción, la estructura de la ronda y los planes de expansión fuera de Argentina. ¿Tendrías 20 minutos esta semana o la próxima?",
+  "confianza": "media",
+  "score": 44,
+  "fit": 36,
+  "key": "conectoenergia",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "A3 Mercados ingresa al negocio energético con una alianza estratégica con Conecto Energía",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMkxuenZqOW90cFRROXQyM2lCcS1mTjd0SmxSTUR4MWU5Zkd5ZWtURzhpR2c0STF3UVM3ZE5VVkZVZHJfX2RQajdrbGNmdlVJRkJXczlJem9nOU5VWnc1NlBvMHNpbnVjUHV0RVl0WW5RSUNWcFNZUUphQXNaVmNFSUhPVWhQbjdha21mQXpMMEQ4OWJ1ckhPM3JRYWhreHNVdmwzUG5naG8tNDVKdk5IX2dUbHEzN2FRWUE?oc=5",
+    "source": "RoadShow",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "A3 Mercados invierte en Conecto Energía y entra al gas",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcTNTV1dnV3ptWWVBNElUSVB2dUZIWUNBY1NRQ2U2S0JfN2tneE1yRUxnTjZsUEhaS1VtYWNmWFlTZUJiY0xLMmEyc1dUc1lUcTRLNGVEdUxsV2drTkpXZVdING1TaTh1RjkyQXZJRVNXaHlIdnBMTUQzY29aa1FVSHJ2ZEZHZ2l6dlZlVXV3?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-18"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.on24.com.ar/negocios/a3-mercados-entra-al-negocio-de-la-energia-de-la-mano-de-conecto-energia/",
+   "https://ecosistemastartup.com/a3-mercados-invierte-en-conecto-energia-y-entra-al-gas/",
+   "https://www.roadshow.com.ar/a3-mercados-ingresa-al-negocio-energetico-con-una-alianza-estrategica-con-conecto-energia/",
+   "https://x.com/idalonso",
+   "https://www.acogen.es/wp-content/uploads/2023/03/MARZO-23-ELECTRICIDAD-GAS-CO2.pdf",
+   "https://roadshow.com.ar/wall-street-arranca-la-semana-en-verde-impulsado-por-google"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "en_portafolio": false
+ },
+ {
   "nombre": "Mozart",
   "website": "",
   "pais": "Colombia",
@@ -3802,6 +4011,154 @@
   ],
   "first_seen": "2026-11-09",
   "last_seen": "2026-12-01",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Pill.ar",
+  "website": "https://pill.ar",
+  "pais": "Argentina",
+  "ciudad": "Córdoba",
+  "sector": "HealthTech",
+  "descripcion": "Impresión 3D multicapa de fármacos y suplementos personalizados en farmacias, que combina varios principios activos en una sola cápsula con dosis a medida.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Enzo Moriconi",
+    "antecedentes": "CEO y cofundador. Experiencia previa, exits y estudios no encontrados."
+   },
+   {
+    "nombre": "Santiago Palma",
+    "antecedentes": "Director científico y cofundador. Antecedentes no encontrados; un medio lo nombra Santiago Real."
+   },
+   {
+    "nombre": "Juan Pablo Real",
+    "antecedentes": "Figura como fundador en la web. Sin información de antecedentes."
+   },
+   {
+    "nombre": "Daniel Real",
+    "antecedentes": "Figura como fundador en la web. Sin información de antecedentes."
+   }
+  ],
+  "etapa": "pre-seed",
+  "estado_ronda": "levantando",
+  "ultima_ronda": "Pre-seed liderado por SF500 (monto y fecha n/d); inversión inicial de US$250K (fecha n/d). Ronda en curso con SF500 y ángeles, monto n/d.",
+  "traccion": "Equipo de 12 personas, convenio con el Colegio de Farmacéuticos de Córdoba y más de 20 fármacos en desarrollo. A dic-2025 solo una farmacia operaba con la tecnología. Sin ingresos reportados.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 10,
+   "sector": 6,
+   "modelo": 3,
+   "traccion": 5,
+   "etapa_timing": 20
+  },
+  "tesis_match": "Cumple los filtros duros (Argentina, pre-seed, base tecnológica) y está levantando ahora con SF500 como lead. Encaja poco con los patrones del portafolio: es hardware y deep-tech de salud, sin fintech, comercio ni IA.",
+  "riesgos": "Riesgo regulatorio y de escalamiento (hardware, farmacias, aprobaciones sanitarias) con tracción mínima (una farmacia) y sin evidencia del equipo fundador.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Enzo, soy del equipo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Vimos la nota sobre Pill.ar y nos llamó la atención la impresión 3D de fármacos en farmacias. Nos gustaría conocer la trayectoria del equipo, la tracción con farmacias y los planes de la ronda actual. ¿Tienes 20 minutos esta semana o la próxima para una llamada?",
+  "confianza": "media",
+  "score": 44,
+  "fit": 24,
+  "key": "pillar",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Pill.ar, la startup cordobesa que imprime fármacos a medida",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ2J5emlucUpWdG45MXdRQ2UySUctVXVsek5Obk9KMXQ4cFNfZmNheFpfckxGYXBfczRRdWRvM3FBS1VLdGxJZWtRQlRvV0stcDRDUzZ6Nmdua1ctSGpHam9XOF9ydnlXRi1XM2Y2S3A0WkRNUG0ySU9XSjNIajFJd2dEMDlCdWgwZHM2TGdrcTN4cVk?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-17"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://puntoapunto.com.ar/luz-verde-para-pill-ar-los-medicamentos-personalizados-impresos-en-3d-llegan-a-las-farmacias",
+   "https://ecosistemastartup.com/pill-ar-la-startup-cordobesa-que-imprime-farmacos-a-medida/",
+   "https://viapais.com.ar/cordoba/funcionan-pastillas-impresas-3d-creo-empresa-cordoba_0_RjJMDoLzdG.html",
+   "https://pill.ar/es/noticias/los-primeros-medicamentos-personalizados-e-impresos-en-3d-llegan-a-las-farmacias-de-cordoba",
+   "https://sinlibretoproducciones.com.ar/pill-ar-la-startup-cordobesa-que-utiliza-impresion-3d-para-personalizar-medicamentos/",
+   "https://pill.ar/news/pill-ar-the-cordoba-based-startup-aiming-to-revolutionize-the-pharmaceutical-industry"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Tecla",
+  "website": "https://teclaacademy.com",
+  "pais": "México",
+  "ciudad": "",
+  "sector": "EdTech",
+  "descripcion": "Tutores con IA que enseñan matemáticas por voz a niños de 6 a 12 años y se adaptan a su ritmo; venden a familias y escuelas.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Lucila Coll",
+    "antecedentes": "Cofundadora y Education Lead. Experiencia previa, exits y estudios no encontrados."
+   },
+   {
+    "nombre": "Rafael de Apellaniz",
+    "antecedentes": "Data Lead. Antecedentes no encontrados."
+   },
+   {
+    "nombre": "Santiago Reyes",
+    "antecedentes": "Technology Lead. Antecedentes no encontrados."
+   },
+   {
+    "nombre": "Valentín Laico",
+    "antecedentes": "Data Scientist. Antecedentes no encontrados; no está claro si es cofundador."
+   }
+  ],
+  "etapa": "pre-seed",
+  "estado_ronda": "sin_info",
+  "ultima_ronda": "sin info",
+  "traccion": "Autorreporte en LinkedIn: más de 10.000 usuarios, decenas de escuelas, bootstrapped y rentables. Pilotos en México y presencia en Colombia y Perú. Sin cifras de ingresos.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 9,
+   "sector": 11,
+   "modelo": 3,
+   "traccion": 9,
+   "etapa_timing": 12
+  },
+  "tesis_match": "IA aplicada con base técnica en LATAM, con equipo complementario de educación, datos y tecnología, y tracción temprana autorreportada sin capital externo. Es candidata natural a pre-seed/seed, pero EdTech infantil queda lejos de los patrones más fuertes del portafolio.",
+  "riesgos": "No hay datos verificables de los fundadores, de ingresos ni de monetización, y la tracción es solo autorreportada.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Lucila, te escribo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM, con interés especial en IA aplicada. Vimos a Tecla en Potencia UP LATAM y nos llamó la atención la tracción con escuelas y familias sin capital externo. ¿Podemos hablar 20 minutos para conocer al equipo, los ingresos y sus planes de levantar capital?",
+  "confianza": "baja",
+  "score": 44,
+  "fit": 32,
+  "key": "tecla",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Tecla: startup mexicana de IA finalista de Potencia UP LATAM",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY19zemZ1SlRic3VsbVU3Q2t1dHM0MExIcVZ1WVJaeGlHM2RaMDV0dkg3VUs3YXJhRkp6TkoyclBxa3NhNXFEZ0k1MTRmbmZCOHpXVE5qWmoxZ0UzdXpsQ09NSWlGTWwzQ0FtTWExUFNNUWlnVXEzeWMzeTAyaU8tQXFoMG9TNndHSDFvcTI2bEQtWlV6?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Tecla, tutor de IA mexicano, avanza en Potencia UP LATAM",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdlQzYUVhTjFjQnRBVXRvV09BaDN1UXJNWkVDM0lZNGNSaW5oelB1WlVSWXQtYW4tT2tzTmdOeE9XVDRsNVMxckljVjc2VjFINEgwZmlNNHJqWm1Sa3JEeWwwNUU2MTBIcXdKVTBXV3luMUtUYkN4ZjAyTHVIRWtaRnAtREFxbXRESWJpZVFB?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-19"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://forbes.com.mx/startup-mexicana-tecla-entre-las-finalistas-de-potencia-up-latam/",
+   "https://ecosistemastartup.com/tecla-tutor-de-ia-mexicano-avanza-en-potencia-up-latam/",
+   "https://ecosistemastartup.com/tecla-startup-mexicana-de-ia-finalista-de-potencia-up-latam/",
+   "https://startuplinks.world/es/news/tecla-academy-lo-que-una-startup-edtech-puede-lograr-tras-pasar-por-ife-launch",
+   "https://www.startuplinks.world/noticias/tecla-academy-lo-que-una-startup-edtech-puede-lograr-tras-pasar-por-ife-launch",
+   "https://teclaacademy.com/quienes-somos"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
   "en_portafolio": false
  },
  {
@@ -4009,6 +4366,101 @@
   ],
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-08",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Pignus",
+  "website": "pignus.cl",
+  "pais": "Chile",
+  "ciudad": "Desconocida",
+  "sector": "IA / SaaS B2B",
+  "descripcion": "Plataforma Rehaviour: realidad virtual, IA y psicología para evaluar conductas de trabajadores en industrias de alto riesgo como minería, construcción y energía.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Felipe Sanhueza",
+    "antecedentes": "CEO y cofundador; sin exits ni experiencia previa documentada en las fuentes."
+   },
+   {
+    "nombre": "Kattina Orellana",
+    "antecedentes": "CIO y cofundadora; sin antecedentes detallados en las fuentes."
+   },
+   {
+    "nombre": "Ricardo Pizarro",
+    "antecedentes": "CTO y cofundador; sin antecedentes detallados en las fuentes."
+   },
+   {
+    "nombre": "Carolina Muñoz",
+    "antecedentes": "Psicóloga, figura como socia fundadora; aporta la base psicológica del producto."
+   }
+  ],
+  "etapa": "seed",
+  "estado_ronda": "sin_info",
+  "ultima_ronda": "US$125K seed, 28 nov. 2022, Magical Startups (Dealroom también lista US$30K de Aster en dic. 2021, sin confirmar); Corfo financió pilotos",
+  "traccion": "Clientes como Equans y Copec; la empresa reporta 20% menos de accidentes. Meta de más de 50 clientes en 2028, sin cifras de ingresos.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 14,
+   "sector": 11,
+   "modelo": 2,
+   "traccion": 10,
+   "etapa_timing": 6
+  },
+  "tesis_match": "IA aplicada y SaaS B2B con base tecnológica real, clientes corporativos en Chile y plan de expandirse a Colombia y México. Equipo completo, con CEO, CTO, CIO y psicóloga.",
+  "riesgos": "Sin evidencia de ingresos ni de experiencia operativa previa de los fundadores, y la ronda no es inminente (prevista para 2027).",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Felipe, soy del equipo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Vimos la entrada de Pignus al programa de EDP y nos interesó Rehaviour, sobre todo la combinación de IA y psicología para seguridad industrial. Nos gustaría conocer su tracción con Copec y Equans y sus planes de expansión a Colombia y México. ¿Tendrías 20 minutos para conversar y mantenernos al tanto de la ronda de 2027?",
+  "confianza": "media",
+  "score": 43,
+  "fit": 37,
+  "key": "pignus",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Pignus: startup chilena de seguridad minera entra a EDP",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZV8xaHU3cmtJUGFTdC1BeWl0SEFXdTl1NWNWYWpteDczX3RyTW1IRWlpTWVKanByNTNoVkl3MEtqNjZHTzBxR2E4dTh5ckZUcU5tMVB1cmktS1FTbXN2eHZkcUxXaTE1YUw5N2hWYy1NdUswc2ZUNmF6Q2RyaFdYMWUzVGdaS19DLTVCMC13?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-21"
+   },
+   {
+    "title": "Startup chilena Pignus participó en el Bootcamp Energy Starter de EDP en Lisboa",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOGNGSU5uRWNBUzg0NXFtcDZ4SnRLOVhqNnVXSFRqLVo5NXFub1FuTy1PNEdWeXpRdHJEbnRBMkVHczZoVHNWbmNGeEM5VGFveDktSm82MHFMc3ZmWTVwaFd4bFFPN3JpdFB0c3pFX3VIWkFibWJtUEJrOGpCa0R4cDVKbFJJbnZMMVJKcGs2TUNUZFVhd1JHNVlNSUozcE85dnR0ZkR0Zk5IeEVJ?oc=5",
+    "source": "Portal Minero",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Pignus, startup chilena de seguridad minera, llega a EDP",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZzdmbEF0eDNjeDVnSE1OOFcteDh0ak1TYzRsWTdvSkZPSlhYQ2FNQi1kUzFlZXRJTVJfd3R4d2MybHN0T3M3R1A0NkxWUWdDNkNMZThmNE92d3NHUEVfZkN4MWREQ0hlaGNxZXlUdks1bm5tWFYyQVpzdVNhbWNPSXp3dUg1Nkcxc3RwSkVn?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "Pignus, la startup minera chilena que entra al radar de EDP",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONm9YcS1CaURSLV9PUUZoalMxaEplblVKZktDT0VpSkE0T1N3dklIYVRpUHVoLTQwUm9zNTE0c0ZKWjlSVVhjWE1Gbjk1LXkzZTZkcDNNRllOUjI2Q1ZhcEIwZGlNcWxPbnZjM3ExNUFlYXc5OE5OMjJILXAyRGxsS2J3STVzQkJaemRPd0tKMTBlMzg?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Pignus, startup chilena de RV, elegida por EDP en Lisboa",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdkFXWDd5UVFscHV2bFZKTXRTR21Mbkp4Y1ZmVnBpcnZuQ1pYZjNCRmJYUVA1WU5uMzJoVGhHbXZUeEtweS0zU2EwZG01WVZGQkRqU2RsZ2RWd2wzMTliU2NiME9YR1J0cGNydzlST2JRejUyazh3OV9MTGtESTl4aWFUWThmWi1OcHBlbHZR?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-18"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.guiaminera.cl/startup-chilena-pignus-llevara-su-tecnologia-a-la-semana-minera-de-expo-osaka-2025/",
+   "https://www.cienciaenchile.cl/startup-chilena-pignus-participo-en-el-bootcamp-energy-starter-de-edp-en-lisboa/",
+   "https://ecosistemastartup.com/pignus-startup-chilena-de-seguridad-minera-llega-a-edp/",
+   "https://ecosistemastartup.com/pignus-startup-chilena-de-seguridad-minera-entra-a-edp/",
+   "https://ecosistemastartup.com/pignus-startup-chilena-de-rv-elegida-por-edp-en-lisboa/",
+   "https://ecosistemastartup.com/pignus-la-startup-minera-chilena-que-entra-al-radar-de-edp/"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
   "en_portafolio": false
  },
  {
@@ -4708,6 +5160,60 @@
   ],
   "first_seen": "2026-11-09",
   "last_seen": "2026-11-09",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "P4D",
+  "website": "",
+  "pais": "Argentina",
+  "ciudad": "",
+  "sector": "IA / SaaS B2B",
+  "descripcion": "Capa agéntica de IA para acceso a la atención en salud: agentes integrados a sistemas de gestión que ejecutan trámites del paciente por WhatsApp, web, mail o voz.",
+  "modelo_comparable": "",
+  "fundadores": [],
+  "etapa": "desconocida",
+  "estado_ronda": "sin_info",
+  "ultima_ronda": "sin info",
+  "traccion": "Reporta 50.000 usuarios al mes y clientes grandes de LATAM en salud, transporte, logística, finanzas, seguros y real estate. Sin datos de ingresos ni modelo de cobro.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 5,
+   "sector": 15,
+   "modelo": 3,
+   "traccion": 10,
+   "etapa_timing": 6
+  },
+  "tesis_match": "IA aplicada B2B con agentes conversacionales y clientes corporativos en LATAM, alineada con la ambición de Latin Leap en IA y con patrones del portafolio como Keybe y Dapta. La tracción reportada es un buen punto de partida, pero falta validarla.",
+  "riesgos": "No hay información de fundadores, ronda, ingresos ni modelo de cobro, y la tracción de 50.000 usuarios al mes no está verificada como ingreso recurrente.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola, soy del equipo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Vimos la nota sobre P4D y sus 50.000 usuarios al mes, y nos interesa mucho su enfoque de agentes de IA para el acceso a la salud. ¿Podríamos conversar 20 minutos para conocer al equipo, el modelo de ingresos y sus planes de financiamiento?",
+  "confianza": "baja",
+  "score": 39,
+  "fit": 33,
+  "key": "p4d",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "P4D: startup argentina de IA con 50.000 usuarios al mes",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaUdtZE5pY3Blc0dnNVplMkRJUFkyYXdLX09YTUlneVZpOWt2MW56TTJYd3JENFZkVkpkd0toMVFObTVXdkRyR21lVnA0N1VHQ3FpUENxSGFNbmx1VDJLSVBYcDctSll0VUREYWUzUDZ2Q1hPTG5hOXhhSmVyWEdhUkJ0Z2I2aDFubWN1cFh3?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-15"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.eldia.com/informacion-general/de-la-plata-a-europa-p4d-la-startup-argentina-que-combina-inteligencia-artificial-y-talento-humano-informacion-general_1797343556",
+   "https://www.ambito.com/negocios/healthtech-cuales-son-las-startups-argentinas-que-buscan-transformar-el-negocio-la-salud-la-ia-n6314683",
+   "https://ecocuyo.com/nota/150834/dos-emprendimientos-mendocinos-fueron-seleccionados-entre-las-11-startups-mas-innovadoras-del-pais",
+   "https://dossierweb.com.ar/healthtech-cuales-son-las-startups-argentinas-que-buscan-transformar-el-negocio-de-la-salud-mediante-la-ia/",
+   "https://tracxn.com/d/artificial-intelligence/ai-startups-in-saas-in-argentina/___KWRWzVExsXVSEEuEbCMaHfSUrOTkAEsQm6zXsfNvDs/companies",
+   "https://economis.com.ar/las-11-startups-que-marcan-el-rumbo-del-nuevo-ecosistema-emprendedor-argentino/"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
   "en_portafolio": false
  },
  {
@@ -5642,6 +6148,73 @@
   "en_portafolio": false
  },
  {
+  "nombre": "Bettersport",
+  "website": "",
+  "pais": "Chile",
+  "ciudad": "Santiago",
+  "sector": "IA / SaaS B2B",
+  "descripcion": "Plataforma con IA que convierte el sponsorship deportivo en inversión con impacto medible; licencias anuales pagadas por marcas para reportar el impacto de sus patrocinados.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Felipe Villarino",
+    "antecedentes": "Fundador, exseleccionado nacional de rugby, CEO de AQUA4D Latam; sin exits ni estudios confirmados."
+   },
+   {
+    "nombre": "Sebastián Pacheco",
+    "antecedentes": "Cofundador y CEO; más de 10 años en cargos ejecutivos en el Ministerio del Deporte; MBA U. de Chile."
+   },
+   {
+    "nombre": "Ignacio Kuncar",
+    "antecedentes": "Aparece en el equipo; rol no encontrado."
+   }
+  ],
+  "etapa": "pre-seed",
+  "estado_ronda": "sin_info",
+  "ultima_ronda": "Segunda ronda de ~$70 millones CLP con cercanos (7%), hace unos 4 años; antes US$300K de familiares. Sin institucionales.",
+  "traccion": "Clientes declarados: federaciones de tenis, triatlón y rugby; acuerdos en cierre (COC, Adidas, Chevrolet) según artículo antiguo. Sin ingresos ni crecimiento verificables.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 9,
+   "sector": 8,
+   "modelo": 1,
+   "traccion": 6,
+   "etapa_timing": 6
+  },
+  "tesis_match": "Es una startup chilena de SaaS B2B con componente de IA en etapa temprana, y encaja en lo geográfico y en la etapa. Sin embargo, el nicho de sostenibilidad deportiva queda lejos de los patrones del portafolio.",
+  "riesgos": "Equipo sin trayectoria en scale-ups ni perfil técnico claro, sin ingresos verificables y con una expansión regional anunciada hace años que sigue sin ejecutarse.",
+  "accion": "descartar",
+  "mensaje_contacto": "Hola Felipe y Sebastián, soy del equipo de Latin Leap, un VC studio en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Vimos la nota de Diario Financiero sobre Bettersport y nos interesó su enfoque de licencias para medir el impacto del sponsorship. Nos ayudaría saber qué ingresos recurrentes tienen hoy, cuántos clientes pagan y cómo avanza su expansión a Perú, Colombia y México. Si les parece, conversamos 20 minutos.",
+  "confianza": "media",
+  "score": 30,
+  "fit": 24,
+  "key": "bettersport",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Bettersport: la startup chilena que busca movilizar US$ 10 millones en el negocio deportivo y prepara su arribo a EEUU",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR3dJLWdRVHpCU0t5SlViWENpQkRaT21YbWhJSjRjRWpDeG1PUDMwMkhGdkdxMmVsSXNYdlFjU25oNjNpLUt0U21qc3pNRHdnS0ZieWlpTEdVV1Vzc3FheU9YR2puNmUyQkJjRzBNemZQY0hXd1NScWRHaU1hUE5XM3JYVVNOaWJiMkV2bTRoN1FFWnh4S0tNdTlmYi1yOTlfYVVodUNCX1NYT1NM?oc=5",
+    "source": "Diario Financiero",
+    "date": "2026-12-16"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.df.cl/df-lab/innovacion-y-startups/bettersport-la-startup-deportiva-que-bordea-el-us-1-millon-en",
+   "https://www.df.cl/bettersoport-la-startup-que-busca-transformar-al-deporte-en-un-actor",
+   "https://www.df.cl/noticias/site/tax/port/fid_noticia/taxport_4___3798.html",
+   "https://ecosistemastartup.com/bettersport-startup-chilena-que-mide-el-impacto-esg/",
+   "https://www.linkedin.com/in/felipe-villarino-bb519024",
+   "https://cl.linkedin.com/posts/felipe-villarino-bb519024_bettersport-la-startup-que-busca-transformar-activity-6990761943133237248-lcBj?trk=public_profile_like_view"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "en_portafolio": false
+ },
+ {
   "nombre": "Bold",
   "website": "",
   "pais": "Colombia",
@@ -6101,6 +6674,69 @@
   ],
   "first_seen": "2026-10-23",
   "last_seen": "2026-10-23",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Humand",
+  "website": "https://humand.co",
+  "pais": "Argentina",
+  "ciudad": "Buenos Aires",
+  "sector": "HR-tech",
+  "descripcion": "Plataforma móvil de RR. HH. y comunicación interna para trabajadores sin escritorio: recibos de sueldo, procesos y comunicación centralizados en una app.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Nicolás Benenzon",
+    "antecedentes": "CEO y cofundador; ganó JP Morgan Code for Good 2018 y licitación de ArcelorMittal Acindar 2019; sin exits previos conocidos."
+   },
+   {
+    "nombre": "Gerónimo Maspero",
+    "antecedentes": "CTO y cofundador; mismo recorrido de concursos y licitaciones con Benenzon; sin exits previos reportados."
+   }
+  ],
+  "etapa": "series-a-o-mas",
+  "estado_ronda": "cerro_recientemente",
+  "ultima_ronda": "Serie A de US$66M, 23 feb 2026, liderada por Kaszek y Goodwater Capital; participaron Marcos Galperín y otros",
+  "traccion": "Más de 1,6M de usuarios en más de 1.500 empresas de 51 países; clientes como Ledesma, Dia y Gestamp; ingresos estimados por Forbes en US$20M anuales.",
+  "filtros": {
+   "geografia": true,
+   "etapa": false,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 18,
+   "sector": 16,
+   "modelo": 2,
+   "traccion": 18,
+   "etapa_timing": 0
+  },
+  "tesis_match": "Encaja en sector (HR-tech, SaaS B2B con foco LATAM) y tiene tracción real, pero ya superó el rango de pre-seed/seed del fondo.",
+  "riesgos": "Cerró una Serie A de US$66M en 2026, fuera de la etapa objetivo y con cheques muy superiores al ticket de Latin Leap.",
+  "accion": "descartar",
+  "mensaje_contacto": "Hola Nicolás, felicitaciones por la Serie A y por la tracción de Humand. En Latin Leap invertimos en pre-seed y seed en LATAM, así que por etapa no encajamos hoy, pero seguimos de cerca lo que construyen. Si más adelante les interesa conversar con operadores de la región o conocer otras startups de HR-tech que vemos, con gusto lo hacemos.",
+  "confianza": "alta",
+  "score": 30,
+  "fit": 20,
+  "key": "humand",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Ualá, Humand y Pomelo: las mayores rondas de 2026",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU0NQemVIYUJ4OGpoT0QyMUVxNDBYVWpzc2V3cVBYa2g1RHRyTHBOVmJEYjNubkpMaW90eHBMZEJCRGVnb3hsRmNlTGJWdHotSW9xNkEyNF9rOG9QNlhIcm12ZC1pc3FBcm50NzRnRS1ONWtGRkJnS1RTajgwZEVGblA0Qng?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-17"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://humand.co/es/compara/mejor-software-rrhh-argentina/",
+   "https://www.descubre.vc/noticia/humand-plataforma-argentina-que-revolucion-rrhh-en-1-000-empresas-2025-07-30",
+   "https://wp.mercado.com.ar/talento-y-liderazgo/humand-la-plataforma-que-revoluciono-rrhh-en-1-000-empresas/",
+   "https://www.infobae.com/economia/2026/02/25/una-startup-argentina-de-recursos-humanos-recibio-una-inversion-de-usd-66-millones-los-apoyan-galperin-y-otros-cinco-unicornios/",
+   "https://www.todostartups.com/31/185719/startup-argentina-transforma-gestion-rrhh-comunidades-digitales",
+   "https://defonline.com.ar/ciencia-tecnologia/que-es-humand-la-startup-argentina-que-sorprendio-con-una-inversion-record-en-latinoamerica/"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
   "en_portafolio": false
  },
  {
@@ -6782,6 +7418,12 @@
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYXdkZzJHWGQ0ZFJQZTVqc09IZVJpMXpqbGpFbDhTeDZKbi0zWXJZbDM4S1B5cENmQ2s3MS1ObkZTaTFyOEtBRGIxaERoRVVLNGI0SUNPcF9ITXhnbnNKMDA4TXZORk44U0RoMkxyanNXbGU1Z1VGV2I1bVNmR0dHcV9yU3V6RF9JYTR1a3dLYkV6RXc?oc=5",
     "source": "El Ecosistema Startup",
     "date": "2026-10-30"
+   },
+   {
+    "title": "Ualá, Humand y Pomelo: las mayores rondas de 2026",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU0NQemVIYUJ4OGpoT0QyMUVxNDBYVWpzc2V3cVBYa2g1RHRyTHBOVmJEYjNubkpMaW90eHBMZEJCRGVnb3hsRmNlTGJWdHotSW9xNkEyNF9rOG9QNlhIcm12ZC1pc3FBcm50NzRnRS1ONWtGRkJnS1RTajgwZEVGblA0Qng?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-17"
    }
   ],
   "fuentes_investigacion": [
@@ -6793,7 +7435,7 @@
    "https://www.fintechile.org/noticias/el-proximo-unicornio-la-fintech-pomelo-busca-duplicar-el-tamano-del-negocio-en-2025"
   ],
   "first_seen": "2026-11-02",
-  "last_seen": "2026-11-02",
+  "last_seen": "2026-12-21",
   "en_portafolio": false
  },
  {
@@ -7006,6 +7648,65 @@
   "en_portafolio": false
  },
  {
+  "nombre": "Triciclo Tech",
+  "website": "",
+  "pais": "España",
+  "ciudad": "Madrid",
+  "sector": "ClimateTech",
+  "descripcion": "Recupera, evalúa, reacondiciona y reubica infraestructura y dispositivos retirados por empresas de telecomunicaciones y centros de datos, con software propio para estimar emisiones evitadas.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Manuel Alomar Raig",
+    "antecedentes": "Ingeniero civil industrial chileno, más de 15 años en telecomunicaciones, tecnología, compras e innovación a nivel internacional; sin exits conocidos."
+   }
+  ],
+  "etapa": "pre-seed",
+  "estado_ronda": "sin_info",
+  "ultima_ronda": "sin info (desarrollada con capital propio)",
+  "traccion": "Operaciones desde junio de 2026 y EBITDA positivo desde el primer mes; sin datos de clientes, ingresos ni crecimiento.",
+  "filtros": {
+   "geografia": false,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 9,
+   "sector": 6,
+   "modelo": 2,
+   "traccion": 6,
+   "etapa_timing": 8
+  },
+  "tesis_match": "Fundador chileno con experiencia en telecom y modelo B2B de economía circular con EBITDA positivo, pero el negocio es español y sin presencia en LATAM. Solo un posible interés futuro en el decreto chileno de RAEE.",
+  "riesgos": "Opera en España/Europa sin presencia en LATAM hispanohablante, lo que incumple el filtro duro de geografía; además es un negocio de reacondicionamiento intensivo en activos, con poca base tecnológica.",
+  "accion": "descartar",
+  "mensaje_contacto": "Hola Manuel, felicitaciones por el premio EXPANSIÓN Start Up 2026. Somos Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Hoy Triciclo Tech opera en España, fuera de nuestro foco, pero si activan su expansión a Chile u otros mercados de la región por el decreto de RAEE, nos encantaría conversar.",
+  "confianza": "media",
+  "score": 30,
+  "fit": 20,
+  "key": "triciclotech",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Triciclo Tech, startup chilena de economía circular premiada",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaFNnNzFyWlBDYy00VVZLdnNrWEVCclNmSnUzMEtJeUhiV3JfWWpoa2hBS1VTdG1OaDVJVFhLM0dIZzFDMzBtb0U3djZGRzdVRzdKNm4zMXllLTJtaVgyUUJuX1RDNGQ2OFFleGhNNVFLTzY1UUJTZU1FUjB2NTNHdlpoUE11MkZ2aWxpWkVqLTNUOG9Q?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-17"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://adprensa.cl/startup-fundada-por-ingeniero-chileno-gana-premio-en-espana-con-innovador-modelo-de-economia-circular-para-las-telecomunicaciones/",
+   "https://www.paiscircular.cl/economia-circular/triciclo/",
+   "https://www.df.cl/empresas/empresas-y-startups/la-empresa-chilena-que-gano-premio-de-economia-circular-en-davos-por",
+   "https://ecosistemastartup.com/triciclo-tech-startup-chilena-de-economia-circular-premiada/",
+   "https://asipla.cl/triciclos-17-anos-impulsando-el-reciclaje-y-anticipando-la-economia-circular-en-chile/",
+   "https://emmamobility.cl/blog/oficinas-triciclo-reciclaje/"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "en_portafolio": false
+ },
+ {
   "nombre": "Ualá",
   "website": "https://www.uala.com.ar",
   "pais": "Argentina",
@@ -7050,6 +7751,12 @@
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdUx6THR0RG4zUmY2UWJwdDRNcGVYUDZ3ZExuV2ZBX2lROWlOYjlNVk9YR01IM3RRV0NySjdhdk9XUDlESnNHNm9hRnpGcVJUUWVkeHRHbWlidTZhSGNwWEs3WkZxVDltNlhrV1JKYzIzM1drNklET1VmTktDbGJDeTVQREJFam85VE1fN0pxNWJOcjZUajNiNVVUSVhBTWJZWThOaHNB?oc=5",
     "source": "Tracxn",
     "date": "2026-12-03"
+   },
+   {
+    "title": "Ualá, Humand y Pomelo: las mayores rondas de 2026",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU0NQemVIYUJ4OGpoT0QyMUVxNDBYVWpzc2V3cVBYa2g1RHRyTHBOVmJEYjNubkpMaW90eHBMZEJCRGVnb3hsRmNlTGJWdHotSW9xNkEyNF9rOG9QNlhIcm12ZC1pc3FBcm50NzRnRS1ONWtGRkJnS1RTajgwZEVGblA0Qng?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-17"
    }
   ],
   "fuentes_investigacion": [
@@ -7061,7 +7768,7 @@
    "https://www.bloomberglinea.com/latinoamerica/argentina/tether-invierte-en-la-fintech-argentina-uala-y-refuerza-su-apuesta-por-america-latina/"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-21",
   "en_portafolio": false
  },
  {
@@ -7271,6 +7978,69 @@
   ],
   "first_seen": "2026-11-16",
   "last_seen": "2026-11-16",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Kinzbio",
+  "website": "kinzbio.com",
+  "pais": "Uruguay",
+  "ciudad": "Montevideo",
+  "sector": "Otro",
+  "descripcion": "Biotech que desarrolla antimicrobianos de precisión con bacteriófagos contra infecciones resistentes a antibióticos, con terapias personalizadas para pacientes y soluciones preventivas hospitalarias.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Gregorio Iraola",
+    "antecedentes": "CEO; dirige desde 2019 el Laboratorio de Genómica Microbiana del IP Montevideo; Pasteur Network Talent Award 2021. Sin exits ni experiencia operativa comercial."
+   },
+   {
+    "nombre": "Josefina Puig",
+    "antecedentes": "Bióloga y directora científica del proyecto; experiencia previa no encontrada."
+   }
+  ],
+  "etapa": "seed",
+  "estado_ronda": "cerro_recientemente",
+  "ultima_ronda": "US$3M con inversores privados sin identificar, cierre previsto a fines de 2026 según prensa (no confirmado); antes, ángeles en 2021 y empresarios biotech en 2023, montos sin info",
+  "traccion": "Una terapia con fagos aplicada a una paciente en 2024; opera en Uruguay, Brasil y Colombia; 5 empleados. Ingresos sin cifras; el 95% de éxito es dato de la empresa, sin metodología.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 12,
+   "sector": 4,
+   "modelo": 2,
+   "traccion": 5,
+   "etapa_timing": 6
+  },
+  "tesis_match": "Encaja en geografía (Uruguay) y en etapa seed, pero la biotecnología clínica queda lejos de los patrones del portafolio (fintech pyme, comercio, logística, SaaS e IA).",
+  "riesgos": "Negocio intensivo en capital y con regulación clínica; la siguiente ronda de US$30M para una planta supera por mucho el cheque de US$250-500K y el equipo es científico, sin perfil comercial.",
+  "accion": "descartar",
+  "mensaje_contacto": "Hola Gregorio, soy del equipo de Latin Leap. Felicitaciones por el cierre de los US$3M y por el trabajo de Kinzbio en fagoterapia en la región. Nuestra tesis se centra en fintech, comercio, logística e IA/SaaS en etapas pre-seed y seed, así que por ahora no vemos encaje directo. Nos encantaría seguir el avance de la compañía y quedar en contacto.",
+  "confianza": "media",
+  "score": 29,
+  "fit": 23,
+  "key": "kinzbio",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Kinzbio, la biotech uruguaya, cierra US$3M y busca US$30M",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcWFGM2F6S29iM2pmVEtpVUN1dEg2bTVQVXc5SWpNRndrTjRQVWRsOXJYN2dBU1RYempHUkpMOVhXNDZ4NV9PQmtYcDBIMTh6WnNZLWJmZ20wNG85cWNoUE5GWVFFeXhxamt1elJkeU9ZTVNtTnAtVGFZLWtUOTI3eDJWVU5yV2lSRk9icw?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-21"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://ladiaria.com.uy/futuro/articulo/2026/7/empresa-uruguaya-realiza-primera-terapia-con-virus-contra-una-infeccion-resistente-de-protesis-de-cadera-en-latinoamerica/",
+   "https://ladiaria.com.uy/salud/articulo/2024/10/empresa-uruguaya-desarrollo-una-tecnologia-que-permite-tratar-a-medida-infecciones-resistentes-a-los-antibioticos-en-centros-de-salud/",
+   "https://www.descubre.vc/kinzbio",
+   "https://ecosistemastartup.com/kinzbio-la-biotech-uruguaya-cierra-us3m-y-busca-us30m/",
+   "https://ecosistemastartup.com/kinzbio-startup-uruguaya-logra-95-de-exito-con-ia-y-bacteriofagos/",
+   "https://atlasstartup.uy/startups/kinzbio"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
   "en_portafolio": false
  },
  {
