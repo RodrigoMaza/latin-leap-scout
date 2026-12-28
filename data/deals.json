@@ -1593,6 +1593,12 @@
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZWNCNDVNVDVaajZyOVdHUWtPRExvWXFxQlRITmI1SlR0S0hOZENvWUNwMEdUcUliQjJfYU91d0laSjlkc3hKbC1GRVQ4N09LWWE5SDBiWlVvQ3dNc0F2QzFkSlAxbzZmTWFCeWVYTFVzS1BKUmd2Ym5qb2tOelF1dVRGeE5nZ3c?oc=5",
     "source": "El Ecosistema Startup",
     "date": "2026-12-17"
+   },
+   {
+    "title": "Fonder, la startup argentina que usa IA para gestionar las finanzas de las PyMES, levantó USD 500.000",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDBtUjU4ajJwWWVjYURZZ2o1N1BaVUR3M01aYVo3WmFqQ3dVOGRWVk8xakhiS0dyTWxkNTA3TDlLSVdYbjNEb0dTMk1pc2VJOVhxelkwamRESzdjdnprVGN4WmZQMEJxNUdxQWlBLWpGc3dVT25CQnZJb3ZZcFc5RzJ2eW9tcEtOWTVQU0NZdy1uNS0zXzlHTFd6emxjYXU1ekJFRTZYZTJtSGhlSlB3TkM5VHFhS1QxQjNfcVhpUUk4dGdCMTh6b2hvSXZSTC1V?oc=5",
+    "source": "ITSitio",
+    "date": "2026-12-22"
    }
   ],
   "fuentes_investigacion": [
@@ -1604,7 +1610,7 @@
    "https://www.startupjournal.io/article/una-startup-argentina-de-tesoreria-con-ia-abre-una-ronda-de-500-000-usd-c62029"
   ],
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-28",
   "en_portafolio": false
  },
  {
@@ -3517,6 +3523,73 @@
   ],
   "first_seen": "2026-11-02",
   "last_seen": "2026-11-02",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Gymly",
+  "website": "https://gymly.cl",
+  "pais": "Chile",
+  "ciudad": "Santiago",
+  "sector": "IA / SaaS B2B",
+  "descripcion": "SaaS y CRM para gimnasios, clubes y entrenadores personales, con marketplace de programas de entrenamiento; opera en Chile y Perú y llega a México en 2027.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "Martín Seguel",
+    "antecedentes": "Desarrollador, lidera el desarrollo de Gymly; reconocido en el Swift Student Challenge de Apple."
+   },
+   {
+    "nombre": "Mauricio Noval",
+    "antecedentes": "Fundador de los gimnasios boutique Inprov y Terrez; conoce al cliente objetivo desde la operación."
+   },
+   {
+    "nombre": "Ignacio Hermosilla",
+    "antecedentes": "Arquitecto y empresario, cofundador de Inprov y Terrez; impulsa Axiom, empresa de soluciones digitales."
+   }
+  ],
+  "etapa": "desconocida",
+  "estado_ronda": "sin_info",
+  "ultima_ronda": "sin info",
+  "traccion": "Cerca de 10 mil clientes en menos de un año, en Chile y Perú; sin ingresos ni crecimiento medido; meta 2027: 40 mil usuarios y más de 100 gimnasios.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 16,
+   "sector": 10,
+   "modelo": 3,
+   "traccion": 8,
+   "etapa_timing": 10
+  },
+  "tesis_match": "SaaS B2B vertical para pymes (gimnasios y entrenadores) en LATAM, con equipo complementario (técnico y operador del sector) y expansión a México. Se parece al patrón de infraestructura para negocios pequeños, aunque sin foco en IA ni fintech.",
+  "riesgos": "No hay evidencia de ingresos ni de ronda: los 10 mil clientes pueden ser usuarios de la versión gratuita, y los países de operación tienen datos contradictorios.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola Martín, Mauricio e Ignacio, soy del equipo de Latin Leap, un VC studio con base en Medellín y CDMX que invierte en pre-seed y seed en LATAM. Vimos que Gymly llega a México y nos interesa su combinación de SaaS para gimnasios y marketplace de entrenadores. ¿Podríamos hablar 20 minutos sobre cuántos clientes pagan, cómo monetizan el marketplace y si están levantando capital?",
+  "confianza": "baja",
+  "score": 47,
+  "fit": 37,
+  "key": "gymly",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Gymly: startup chilena de fitness llega a México",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORlZMaVBNUzlKb1FBS3ZrMmJvMDZVMWRGY3FDeDJmT1VZNmdmTHgwbGY0ckRVelpyVWhKLXMtSUktWGRPOXdqcHlEMTdhMldLWW5QcmtrU2ItTGVFczVtTUNCeV9aeTNJeTNmeUVqLU41cHo5RUsxMGFSbi1yYTJPZWZNVU4?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-28"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://ecosistemastartup.com/gymly-startup-chilena-de-fitness-llega-a-mexico/",
+   "https://ecosistemastartup.com/startup-battlefield-200-las-16-startups-de-retail-y-media/",
+   "https://www.diariosustentable.com/2026/12/casi-10-mil-clientes-en-menos-de-un-ano-la-startup-chilena-de-fitness-que-entrena-a-team-chile-y-prepara-su-llegada-a-mexico/",
+   "https://www.latercera.com/emprendimiento/noticia/dos-emprendedores-fitness-y-un-programador-premiado-por-apple-crean-revolucionaria-app-que-ya-se-usa-en-chile-y-peru/",
+   "https://www.latercera.com/emprendimiento/noticia/de-la-cancha-a-la-nube-el-juego-en-el-que-estan-las-sportech-chilenas/",
+   "https://www.latercera.com/etiqueta/gimnasios/"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "en_portafolio": false
  },
  {
@@ -6148,6 +6221,60 @@
   "en_portafolio": false
  },
  {
+  "nombre": "Menta",
+  "website": "",
+  "pais": "Argentina",
+  "ciudad": "",
+  "sector": "HealthTech",
+  "descripcion": "Startup argentina de inteligencia artificial aplicada a salud/medicina; ganadora del premio Santander X según un titular, sin más detalle del producto.",
+  "modelo_comparable": "",
+  "fundadores": [],
+  "etapa": "desconocida",
+  "estado_ronda": "sin_info",
+  "ultima_ronda": "sin info",
+  "traccion": "Solo señal de validación externa: ganó Santander X. Sin datos de ingresos, clientes ni crecimiento.",
+  "filtros": {
+   "geografia": true,
+   "etapa": true,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 5,
+   "sector": 12,
+   "modelo": 2,
+   "traccion": 4,
+   "etapa_timing": 8
+  },
+  "tesis_match": "IA aplicada en salud encaja con la ambición del fondo en IA y opera en Argentina (LATAM hispano). Probable etapa temprana, pero sin evidencia de equipo ni tracción.",
+  "riesgos": "No hay información de fundadores, producto, tracción ni ronda; HealthTech/IA médica implica regulación y ciclos de venta largos.",
+  "accion": "seguimiento",
+  "mensaje_contacto": "Hola, felicitaciones por ganar Santander X. En Latin Leap invertimos en pre-seed y seed en LATAM, con interés especial en IA aplicada. Nos gustaría conocer más sobre Menta, su equipo, tracción y planes de financiamiento. ¿Tendrías 20 minutos para una llamada esta semana o la próxima?",
+  "confianza": "baja",
+  "score": 31,
+  "fit": 23,
+  "key": "menta",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Menta: startup argentina de IA médica gana Santander X",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaWFuWmJzS0c5UGluNGZzRUo4UXp6a000ejQ2bi1mb0NQQzhtblFTdkNYeW5OLVFXUXBObDFkbG5XZEZOaEQzM2ZJZnRPeG1BaWlKTWFjMmxPSzUxNTRNWVJCZlVJXzUzOVpjUUlpV0RlTGZPM0c5a2xsVXJ6T3NFdUtuNVYyUUp1V0FNOQ?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-28"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://ecosistemastartup.com/menta-startup-argentina-de-ia-medica-gana-santander-x/",
+   "https://www.ambito.com/negocios/healthtech-cuales-son-las-startups-argentinas-que-buscan-transformar-el-negocio-la-salud-la-ia-n6314683",
+   "https://www.iprofesional.com/negocios/463253-son-argentinos-y-crearon-una-startup-de-salud-que-se-destaco-entre-2000-casos",
+   "https://www.itsitio.com/ar/inteligencia-artificial/menta-argentina-salud-gana-usd-85-000-en-europa-centros-medicos-y-clinicas/",
+   "https://www.diariouno.com.ar/tecnologia/por-su-ia-la-salud-una-startup-sello-mendocino-gano-un-premio-mas-10-millones-n1629151",
+   "https://ebizlatam.com/startup-argentina-de-salud-gana-usd-85-000-en-europa-desarrollando-ia-para-centros-medicos-y-clinicas/"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "en_portafolio": false
+ },
+ {
   "nombre": "Bettersport",
   "website": "",
   "pais": "Chile",
@@ -8167,6 +8294,73 @@
   ],
   "first_seen": "2026-12-15",
   "last_seen": "2026-12-15",
+  "en_portafolio": false
+ },
+ {
+  "nombre": "Algramo",
+  "website": "https://algramo.com",
+  "pais": "Chile",
+  "ciudad": "Santiago",
+  "sector": "Consumo / Marketplace",
+  "descripcion": "Venta de productos a granel con dispensadores y envases retornables en almacenes de barrio; cerró en julio de 2025 y subasta marca y patentes.",
+  "modelo_comparable": "",
+  "fundadores": [
+   {
+    "nombre": "José Manuel Moller",
+    "antecedentes": "CEO y fundador; ingeniería comercial UC; levantó seed y Serie A; sin exits previos encontrados."
+   },
+   {
+    "nombre": "Raimundo Grebe",
+    "antecedentes": "CFO; venía de Migrantes."
+   },
+   {
+    "nombre": "Pablo Correa",
+    "antecedentes": "CTO."
+   }
+  ],
+  "etapa": "series-a-o-mas",
+  "estado_ronda": "sin_info",
+  "ultima_ronda": "Ronda puente de US$1,5M (fecha sin info); antes Serie A de US$8,5M en julio de 2021 liderada por Dalus Capital con Angel Ventures y FEMSA Ventures",
+  "traccion": "Tuvo clientes como Unilever, Nestlé, Colgate-Palmolive y Walmart Chile, pero cerró operaciones en julio de 2025; ingresos no verificados.",
+  "filtros": {
+   "geografia": true,
+   "etapa": false,
+   "tecnologia": true
+  },
+  "puntajes": {
+   "equipo": 12,
+   "sector": 6,
+   "modelo": 1,
+   "traccion": 4,
+   "etapa_timing": 0
+  },
+  "tesis_match": "Toca el comercio de barrio y el consumo, pero ya no existe como empresa operativa. Solo se subastan marca y patentes.",
+  "riesgos": "La empresa está cerrada, superó la etapa Serie A y su modelo dependía de grandes marcas, no del consumidor final.",
+  "accion": "descartar",
+  "mensaje_contacto": "Hola José Manuel, vimos la noticia de la subasta de la marca y las patentes de Algramo. Valoramos mucho lo que construyeron en el comercio de barrio y en el modelo de envases retornables. Hoy no tenemos un encaje para invertir en Algramo por su etapa y su situación actual. Si en el futuro lanzas un nuevo proyecto en pre-seed o seed en LATAM, nos encantaría conocerlo.",
+  "confianza": "alta",
+  "score": 23,
+  "fit": 20,
+  "key": "algramo",
+  "origen": "noticias",
+  "menciones": [
+   {
+    "title": "Algramo, la startup chilena que subasta su marca y patentes",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXZTazR6RGwtWVYxQUVoeHhhMmZEbm1GMkpoNVYwX0U5d0hFUlFuaE9NUTh0UnNFbkZSbTJDMGNIcVgwSUVlM1l5NEk1Z0UzMkxsTjBlTWk3ckt0YmlsZWtUS2VzTVVUQWx2TC1Sb2FueTRaYXRlUTk0bWRkWEVoV2pac0pjMUJJUXFxcTg5Mzl2Szg?oc=5",
+    "source": "El Ecosistema Startup",
+    "date": "2026-12-28"
+   }
+  ],
+  "fuentes_investigacion": [
+   "https://www.emol.com/noticias/Economia/2025/07/28/1173369/algramo-startup-chile.html",
+   "https://www.globalprivatecapital.org/app/uploads/2021/04/Press-Release-Serie-ALGRAMO-English.pdf",
+   "https://es.weforum.org/stories/business/esta-start-up-chilena-esta-revolucionando-los-envases-reutilizables",
+   "https://es.weforum.org/stories/2022/02/esta-start-up-chilena-esta-revolucionando-los-envases-reutilizables/",
+   "https://www.descubre.vc/algramo",
+   "https://www.descubre.vc/e/algramo"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "en_portafolio": false
  },
  {
